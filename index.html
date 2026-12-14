@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body>
+<title>고운누리치과 역곡</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="부천 역곡역 2번 북부 출구 고운누리치과의 웹사이트 시안. 자연치아 보존 진료 순서, 대표원장 소개와 약력, 진료과목, 진료실 자필 방명록, 자주 묻는 질문, 역곡역에서 걸어오는 길 안내 영상과 진료시간을 한 페이지에 담았다. 첫 화면은 로고의 네 가지 색 원이 가운데에 그려지고 그 안에 고운누리치과와 '2009년부터, 변함없이 같은 자리에서'라는 문구가 떠오르는 치과 병원 홈페이지.">
+<meta name="description" content="부천 역곡역 2번 북부 출구 도보 3분 고운누리치과. 치아는 다시 자라지 않기에, 뽑기 전에 한 번 더 고민합니다. 통합치의학과 전문의 오서진 대표원장. 화요일 밤 9시 야간진료.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+
+<style>
+  /* Layout: 동네 치과 안내문 — 큰 글씨와 넉넉한 줄간격, 로고의 네 가지 원을 반복 모티프로, 원장 캐리커처의 민트를 쉼표 같은 띠 색으로 */
+  :root {
+    --bg: #FBFAF7;
+    --surface: #FFFFFF;
+    --mint: #E3F2EE;
+    --ink: #1E293B;
+    --ink-2: #475569;
+    --ink-3: #7A8494;
+    --line: #E5E2DA;
+    --accent: #D2561A;
+    --accent-soft: #FCEBDD;
+    --ok: #3F8A16;
+    --btn: #1E293B;
+    --btn-ink: #FFFFFF;
+    --band: #1E293B;
+    --band-ink: #F2F4F7;
+    --band-ink-2: #B7C1CF;
+    --naver: #03C75A;
+    --ring-1: #65B729;
+    --ring-2: #1E293B;
+    --ring-3: #F97316;
+    --ring-4: #E11474;
+    --icon-filter: none;
+
+    --serif: 'Noto Serif KR', 'Nanum Myeongjo', 'AppleMyungjo', serif;
+    --sans: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+    --maxw: 1160px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #11151B; --surface: #181D25; --mint: #15272A;
+      --ink: #EDEAE4; --ink-2: #B5BDC9; --ink-3: #8790A0; --line: #283041;
+      --accent: #F28A4B; --accent-soft: #3A2417; --ok: #8DCB5E;
+      --btn: #ECEFF4; --btn-ink: #11151B;
+      --band: #1A2230; --band-ink: #EEF1F5; --band-ink-2: #A9B4C3;
+      --ring-2: #CBD5E1; --icon-filter: invert(0.92);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #11151B; --surface: #181D25; --mint: #15272A;
+    --ink: #EDEAE4; --ink-2: #B5BDC9; --ink-3: #8790A0; --line: #283041;
+    --accent: #F28A4B; --accent-soft: #3A2417; --ok: #8DCB5E;
+    --btn: #ECEFF4; --btn-ink: #11151B;
+    --band: #1A2230; --band-ink: #EEF1F5; --band-ink-2: #A9B4C3;
+    --ring-2: #CBD5E1; --icon-filter: invert(0.92);
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.75;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+  h1, h2, h3 { text-wrap: balance; }
+  .serif { font-family: var(--serif); }
+
+  /* ---------- header ---------- */
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 50; background: var(--bg); }
+  .site-header {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 12px; }
+  .logo { display: block; color: var(--ring-2); text-decoration: none; }
+  .logo svg { display: block; height: 42px; width: auto; }
+  .nav { display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; }
+  .nav a { text-decoration: none; color: var(--ink-2); }
+  .nav a:hover { color: var(--ink); }
+  .nav .nav-cta { color: #fff; background: var(--naver); padding: 9px 18px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+  .nav .nav-cta:hover { color: #fff; filter: brightness(.95); }
+  @media (max-width: 960px) { .nav a:not(.nav-cta) { display: none; } }
+  @media (max-width: 720px) { .nav { display: none; } .logo svg { height: 36px; } }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 58px; padding: 0 28px; border-radius: 14px;
+    font-family: var(--sans); font-size: 17px; font-weight: 700; text-decoration: none;
+    border: 1px solid transparent; cursor: pointer; transition: transform .15s, filter .15s;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-naver { background: var(--naver); color: #fff; }
+  .btn-dark { background: var(--btn); color: var(--btn-ink); }
+  .btn-line { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn small { font-weight: 500; opacity: .8; font-size: 14px; }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  /* ---------- hero: 가운데 로고 네 원 안의 카피 ---------- */
+  .hero { padding-block: 24px 44px; overflow: hidden; }
+  .hero .wrap { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .where { font-size: 14px; font-weight: 700; color: var(--ink-2); margin: 0 0 12px; }
+  .orbit { position: relative; width: min(450px, 88vw, 51vh); aspect-ratio: 1; max-width: 100%; }
+  .orbit svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .orbit circle { fill: none; stroke-width: 1.35; stroke-dasharray: 600; stroke-dashoffset: 0; }
+  .orbit g { transform-origin: 100px 100px; animation: spin 60s linear infinite; }
+  .orbit g:nth-child(2) { animation-duration: 75s; animation-direction: reverse; }
+  .orbit g:nth-child(3) { animation-duration: 90s; }
+  .orbit g:nth-child(4) { animation-duration: 70s; animation-direction: reverse; }
+  .orbit g:nth-child(1) circle { animation: draw 2.2s ease-out .1s backwards; }
+  .orbit g:nth-child(2) circle { animation: draw 2.2s ease-out .4s backwards; }
+  .orbit g:nth-child(3) circle { animation: draw 2.2s ease-out .7s backwards; }
+  .orbit g:nth-child(4) circle { animation: draw 2.2s ease-out 1s backwards; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes draw { from { stroke-dashoffset: 600; } to { stroke-dashoffset: 0; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .r1 { animation: rise .9s cubic-bezier(.2,.7,.2,1) .15s backwards; }
+  .r2 { animation: rise .9s cubic-bezier(.2,.7,.2,1) .45s backwards; }
+  .r3 { animation: rise .9s cubic-bezier(.2,.7,.2,1) .75s backwards; }
+  .r4 { animation: rise .9s cubic-bezier(.2,.7,.2,1) 1.1s backwards; }
+  .r5 { animation: rise .9s cubic-bezier(.2,.7,.2,1) 1.35s backwards; }
+  .orbit .inner { position: absolute; inset: 10%; display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; }
+  .hero-brand {
+    font-family: var(--serif); font-weight: 800;
+    font-size: clamp(16px, 2vw, 22px); letter-spacing: 0.04em;
+    color: var(--ink); margin: 0 0 8px;
+  }
+  .hero h1 {
+    font-family: var(--serif); font-weight: 600;
+    font-size: clamp(20px, 2.5vw, 32px); line-height: 1.3; letter-spacing: -0.035em; margin: 0 0 10px;
+  }
+  .hero h1 .ln { display: block; white-space: nowrap; }
+  .hero-sub { font-size: clamp(14px, 1.35vw, 16px); color: var(--ink-2); line-height: 1.7; margin: 0; max-width: 23em; }
+  .hero-sub b { color: var(--ink); }
+  .hero-sub.out { display: none; }
+  .hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 18px 0 14px; }
+  .today {
+    display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 12px;
+    padding: 10px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line);
+    font-size: 14px; color: var(--ink-2);
+  }
+  .today .state { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); }
+  .today .state::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--ink-3); }
+  .today[data-state="open"] .state::before { background: var(--ok); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ok) 22%, transparent); }
+  .today[data-state="lunch"] .state::before, .today[data-state="soon"] .state::before { background: var(--accent); }
+  @media (max-width: 640px) {
+    .hero { padding-block: 22px 40px; }
+    .orbit { width: min(350px, 88vw); }
+    .orbit .inner { inset: 8%; }
+    .orbit .hero-sub { display: none; }
+    .hero-sub.out { display: block; margin-top: 16px; }
+  }
+
+  /* ---------- facts strip ---------- */
+  .facts { border-block: 1px solid var(--line); background: var(--surface); }
+  .facts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .facts li { padding: 26px 22px; border-left: 1px solid var(--line); min-width: 0; }
+  .facts li:first-child { border-left: 0; padding-left: 0; }
+  .facts .k { display: block; font-size: 13px; color: var(--ink-3); font-weight: 500; letter-spacing: .02em; margin-bottom: 4px; }
+  .facts .v { display: block; font-family: var(--serif); font-size: 20px; font-weight: 600; line-height: 1.4; }
+  @media (max-width: 860px) {
+    .facts ul { grid-template-columns: 1fr 1fr; }
+    .facts li { padding: 20px 16px; }
+    .facts li:nth-child(odd) { border-left: 0; padding-left: 0; }
+    .facts li:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+
+  /* ---------- section scaffolding ---------- */
+  section.block { padding-block: 104px; }
+  @media (max-width: 760px) { section.block { padding-block: 68px; } }
+  .kicker { display: flex; align-items: center; gap: 12px; font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 18px; letter-spacing: .04em; }
+  .kicker .mini-rings { display: inline-flex; }
+  .kicker .mini-rings i { width: 12px; height: 12px; border-radius: 50%; border: 1.6px solid; margin-left: -4px; }
+  .kicker .mini-rings i:first-child { margin-left: 0; }
+  .sec-title { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 3.8vw, 44px); line-height: 1.32; letter-spacing: -0.03em; margin: 0 0 20px; }
+  .sec-lead { color: var(--ink-2); font-size: 18px; max-width: 36em; margin: 0; }
+  .sec-head { margin-bottom: 56px; }
+
+  /* ---------- statement ---------- */
+  .statement { background: var(--mint); }
+  .statement .wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
+  .statement blockquote { margin: 0; font-family: var(--serif); font-size: clamp(30px, 4vw, 46px); line-height: 1.4; font-weight: 600; letter-spacing: -0.03em; }
+  .statement .body p { margin: 0 0 18px; font-size: 18px; color: var(--ink-2); line-height: 1.9; }
+  .statement .body p strong { color: var(--ink); font-weight: 700; }
+  .statement .sig { margin-top: 28px; font-size: 15px; color: var(--ink-3); }
+  .statement .sig b { color: var(--ink); font-family: var(--serif); font-size: 18px; margin-left: 6px; }
+  @media (max-width: 860px) { .statement .wrap { grid-template-columns: 1fr; gap: 32px; } }
+
+  /* ---------- order of care ---------- */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--ink); }
+  .step { padding: 34px 32px 8px 0; min-width: 0; }
+  .step + .step { padding-left: 32px; border-left: 1px solid var(--line); }
+  .step .order { display: flex; align-items: baseline; gap: 10px; margin-bottom: 18px; font-size: 14px; color: var(--ink-3); font-weight: 500; }
+  .step .order b { font-family: var(--serif); font-size: 34px; color: var(--ink); line-height: 1; }
+  .step h3 { font-family: var(--serif); font-size: 25px; font-weight: 600; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .step p { margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.85; }
+  .step.last h3 { color: var(--accent); }
+  @media (max-width: 860px) {
+    .steps { grid-template-columns: 1fr; }
+    .step, .step + .step { padding: 28px 0; border-left: 0; border-bottom: 1px solid var(--line); }
+  }
+
+  /* ---------- doctor ---------- */
+  .doctor { background: var(--band); color: var(--band-ink); }
+  .doctor .wrap { display: grid; grid-template-columns: 360px 1fr; gap: 64px; align-items: start; }
+  .doc-card { background: #fff; border-radius: 20px; overflow: hidden; color: #1E293B; }
+  .doc-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: #fff; }
+  .doc-card .cap { padding: 20px 24px 24px; }
+  .doc-card .cap .t { font-size: 13px; color: #64748B; font-weight: 500; }
+  .doc-card .cap .n { font-family: var(--serif); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+  .doc-card .cap .n small { font-family: var(--sans); font-size: 15px; font-weight: 500; color: #475569; margin-left: 8px; }
+  .doctor .kicker { color: #F6A06A; }
+  .doctor h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.4; letter-spacing: -0.03em; margin: 0 0 24px; }
+  .doctor .say { color: var(--band-ink-2); font-size: 17px; line-height: 1.9; margin: 0 0 16px; max-width: 38em; }
+  .creds { list-style: none; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+  .creds li { padding: 16px 0; border-top: 1px solid color-mix(in srgb, var(--band-ink) 16%, transparent); min-width: 0; }
+  .creds b { display: block; font-size: 17px; font-weight: 700; color: var(--band-ink); }
+  .creds span { font-size: 15px; color: var(--band-ink-2); }
+  .news {
+    margin-top: 28px; display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center;
+    padding: 16px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--band-ink) 22%, transparent);
+  }
+  .news-thumb { padding: 0; border: 0; background: #fff; border-radius: 8px; overflow: hidden; cursor: zoom-in; display: block; }
+  .news-thumb img { display: block; width: 100%; height: 150px; object-fit: cover; object-position: top; }
+  .news-text { min-width: 0; }
+  .news-text span { display: block; font-size: 14px; color: var(--band-ink-2); }
+  .news-text b { display: block; font-size: 17px; margin: 2px 0 12px; }
+  .news-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .news-links button, .news-links a {
+    font: 700 14px var(--sans); padding: 8px 14px; border-radius: 999px; cursor: pointer; text-decoration: none;
+    border: 1px solid color-mix(in srgb, var(--band-ink) 30%, transparent); background: transparent; color: var(--band-ink);
+  }
+  .news-links button:hover, .news-links a:hover { background: color-mix(in srgb, var(--band-ink) 8%, transparent); }
+  dialog.paper { border: 0; padding: 0; border-radius: 14px; background: #fff; max-width: min(720px, calc(100vw - 32px)); }
+  dialog.paper::backdrop { background: rgba(10, 14, 20, .72); }
+  dialog.paper img { display: block; max-width: 100%; max-height: calc(100vh - 48px); width: auto; height: auto; margin: 0 auto; }
+  @media (max-width: 900px) {
+    .doctor .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .doc-card { max-width: 360px; }
+    .creds { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- services ---------- */
+  .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .svc { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 30px 28px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .svc .top { display: flex; align-items: center; gap: 14px; }
+  .svc img { width: 56px; height: 56px; filter: var(--icon-filter); flex: none; }
+  .svc .tag { font-size: 13px; font-weight: 700; color: var(--accent); }
+  .svc h3 { font-family: var(--serif); font-size: 23px; font-weight: 600; margin: 0; letter-spacing: -0.02em; line-height: 1.35; }
+  .svc p { margin: 0; color: var(--ink-2); font-size: 16px; line-height: 1.8; }
+  .svc ul { list-style: none; padding: 14px 0 0; margin: auto 0 0; border-top: 1px dashed var(--line); display: grid; gap: 6px; }
+  .svc li { font-size: 15px; color: var(--ink-2); padding-left: 22px; position: relative; }
+  .svc li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 10px; height: 6px; border-left: 2px solid var(--ok); border-bottom: 2px solid var(--ok); transform: rotate(-45deg); }
+  .svc.first { border-color: var(--ink); box-shadow: inset 0 3px 0 var(--ink); }
+  @media (max-width: 980px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) { .svc-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- guestbook ---------- */
+  .guest { background: var(--mint); }
+  .guest-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 40px; }
+  .guest-head .sec-head { margin: 0; }
+  .scroller-ctrl { display: flex; gap: 10px; }
+  .scroller-ctrl button {
+    width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface);
+    color: var(--ink); font-size: 20px; cursor: pointer;
+  }
+  .scroller {
+    display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding-bottom: 14px; scrollbar-width: thin; min-width: 0;
+  }
+  .note {
+    flex: 0 0 300px; scroll-snap-align: start; background: var(--surface); border-radius: 16px;
+    border: 1px solid var(--line); overflow: hidden; display: flex; flex-direction: column;
+    cursor: pointer; text-align: left; padding: 0; font: inherit; color: inherit;
+  }
+  .note img { width: 100%; height: 210px; object-fit: cover; object-position: top; display: block; background: #eee; }
+  .note .txt { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .note .tag { font-size: 13px; font-weight: 700; color: var(--accent); }
+  .note q { font-family: var(--serif); font-size: 17px; line-height: 1.7; quotes: "“" "”"; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+  .note .more { margin-top: auto; font-size: 14px; color: var(--ink-3); }
+  .note.cover { background: var(--band); color: var(--band-ink); border-color: transparent; }
+  .note.cover .tag { color: #F6A06A; }
+  .note.cover .more { color: var(--band-ink-2); }
+  .guest-foot { margin-top: 22px; font-size: 15px; color: var(--ink-2); }
+
+  dialog.viewer {
+    border: 0; padding: 0; border-radius: 18px; max-width: min(920px, calc(100vw - 32px)); width: 100%;
+    background: var(--surface); color: var(--ink);
+  }
+  dialog.viewer::backdrop { background: rgba(10, 14, 20, .72); }
+  .viewer-inner { display: grid; grid-template-columns: 1fr 1fr; max-height: calc(100vh - 48px); }
+  .viewer-inner img { width: 100%; height: 100%; max-height: calc(100vh - 48px); object-fit: contain; background: #F2F0EB; display: block; }
+  .viewer-text { padding: 32px 30px; overflow-y: auto; min-width: 0; }
+  .viewer-text .tag { font-size: 13px; font-weight: 700; color: var(--accent); }
+  .viewer-text h3 { font-family: var(--serif); font-size: 22px; margin: 8px 0 18px; line-height: 1.4; }
+  .viewer-text p { white-space: pre-line; font-family: var(--serif); font-size: 17px; line-height: 1.95; color: var(--ink-2); margin: 0; }
+  .viewer-close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--btn); color: var(--btn-ink); font-size: 20px; cursor: pointer; }
+  @media (max-width: 720px) {
+    .viewer-inner { grid-template-columns: 1fr; overflow-y: auto; }
+    .viewer-inner img { max-height: 52vh; }
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-wrap { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; align-items: start; }
+  .faq-list { border-top: 2px solid var(--ink); }
+  .faq-list details { border-bottom: 1px solid var(--line); }
+  .faq-list summary {
+    list-style: none; cursor: pointer; padding: 24px 48px 24px 0; position: relative;
+    font-size: 18px; font-weight: 700; line-height: 1.55;
+  }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::before { content: "Q."; font-family: var(--serif); color: var(--accent); margin-right: 10px; }
+  .faq-list summary::after {
+    content: ""; position: absolute; right: 6px; top: 32px; width: 12px; height: 12px;
+    border-right: 2px solid var(--ink-2); border-bottom: 2px solid var(--ink-2); transform: rotate(45deg); transition: transform .2s;
+  }
+  .faq-list details[open] summary::after { transform: rotate(-135deg); top: 38px; }
+  .faq-list .a { padding: 0 0 26px; color: var(--ink-2); font-size: 16px; line-height: 1.9; }
+  .faq-list .a p { margin: 0 0 12px; }
+  .faq-list .a strong { color: var(--ink); }
+  .faq-list .a .note-line { font-size: 15px; background: var(--accent-soft); color: var(--ink); padding: 12px 16px; border-radius: 10px; }
+  .faq-side .sec-lead { margin-bottom: 24px; }
+  @media (max-width: 900px) { .faq-wrap { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* ---------- location ---------- */
+  .visit { background: var(--surface); border-top: 1px solid var(--line); }
+  .route-wrap { display: grid; grid-template-columns: 1.65fr 1fr; gap: 28px; align-items: start; margin-bottom: 64px; }
+  .player { position: relative; border-radius: 16px; overflow: hidden; background: #0d1117; aspect-ratio: 16/9; min-width: 0; }
+  .player video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .player .ctl {
+    position: absolute; left: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; padding: 0 16px; border-radius: 999px; border: 0; cursor: pointer;
+    background: rgba(13,17,23,.72); color: #fff; font: 700 15px var(--sans);
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  }
+  .player .badge {
+    position: absolute; right: 14px; top: 14px; padding: 6px 12px; border-radius: 999px;
+    background: rgba(13,17,23,.72); color: #fff; font-size: 13px; font-weight: 500;
+  }
+  .player .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(255,255,255,.18); }
+  .player .bar i { display: block; height: 100%; width: 0; background: var(--naver); }
+  .legs { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; min-width: 0; }
+  .legs button {
+    width: 100%; display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; text-align: left;
+    padding: 12px 14px; border-radius: 12px; border: 1px solid transparent; background: transparent;
+    font: inherit; color: var(--ink); cursor: pointer;
+  }
+  .legs button:hover { background: var(--bg); }
+  .legs button[aria-current="step"] { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+  .legs .n {
+    width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--bg); border: 1px solid var(--line); font-size: 14px; font-weight: 700; color: var(--ink-2);
+  }
+  .legs button[aria-current="step"] .n { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .legs .last .n { font-size: 11px; }
+  .legs b { display: block; font-size: 16px; line-height: 1.45; }
+  .legs span.d { display: block; font-size: 14px; color: var(--ink-2); line-height: 1.6; margin-top: 2px; }
+  .legs-tip { margin: 10px 0 0; font-size: 14px; color: var(--ink-3); }
+  @media (max-width: 900px) { .route-wrap { grid-template-columns: 1fr; gap: 20px; } }
+
+  .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  @media (max-width: 860px) { .visit-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .info { display: grid; gap: 0; }
+  .info .row { display: grid; grid-template-columns: 96px 1fr; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .info .row:first-child { padding-top: 0; }
+  .info .lab { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+  .info .val { font-size: 17px; min-width: 0; }
+  .info .val .sub { display: block; font-size: 15px; color: var(--ink-3); margin-top: 4px; }
+  .info .val .phone { font-family: var(--serif); font-size: 26px; font-weight: 700; letter-spacing: 0; user-select: all; }
+  .info .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .info .actions .btn { min-height: 52px; font-size: 16px; padding: 0 22px; }
+
+  .hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .hours caption { text-align: left; font-family: var(--serif); font-weight: 600; font-size: 20px; padding-bottom: 14px; }
+  .hours th, .hours td { text-align: left; padding: 15px 14px; border-bottom: 1px solid var(--line); font-size: 17px; }
+  .hours th { font-weight: 700; width: 38%; }
+  .hours td { color: var(--ink-2); }
+  .hours tr.off td { color: var(--ink-3); }
+  .hours tr.is-today { background: var(--accent-soft); }
+  .hours tr.is-today th::after { content: "오늘"; margin-left: 8px; font-size: 12px; font-weight: 700; color: #fff; background: var(--accent); padding: 2px 8px; border-radius: 999px; vertical-align: 2px; }
+  .hours-note { margin-top: 14px; font-size: 15px; color: var(--ink-2); }
+  .hours-note b { color: var(--accent); }
+
+  /* ---------- closing CTA ---------- */
+  .closing { background: var(--band); color: var(--band-ink); text-align: center; }
+  .closing h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.4; margin: 0 0 14px; letter-spacing: -0.03em; }
+  .closing p { color: var(--band-ink-2); margin: 0 0 32px; font-size: 18px; }
+  .closing .ctas { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+  .closing .btn-dark { background: var(--band-ink); color: var(--band); }
+
+  /* ---------- footer ---------- */
+  footer { padding-block: 56px 40px; font-size: 14px; color: var(--ink-3); border-top: 1px solid var(--line); }
+  footer .top { display: flex; justify-content: space-between; align-items: start; gap: 32px; flex-wrap: wrap; margin-bottom: 28px; }
+  footer .logo svg { height: 38px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+  footer nav a, footer nav button { text-decoration: none; color: var(--ink-2); background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
+  footer nav button:hover, footer nav a:hover { color: var(--ink); text-decoration: underline; }
+  footer p { margin: 0 0 6px; line-height: 1.8; }
+  footer .tbd { border-bottom: 1px dashed var(--ink-3); }
+
+  dialog.info-modal {
+    border: 0; padding: 28px 24px; border-radius: 18px; max-width: min(640px, calc(100vw - 28px)); width: 100%;
+    max-height: calc(100vh - 48px); background: var(--surface); color: var(--ink); overflow-y: auto;
+  }
+  dialog.info-modal::backdrop { background: rgba(10, 14, 20, .72); }
+  dialog.info-modal h3 { font-family: var(--serif); font-size: 22px; margin: 0 0 14px; padding-right: 40px; }
+  dialog.info-modal p { color: var(--ink-2); font-size: 15px; line-height: 1.8; margin: 0 0 12px; }
+  dialog.info-modal .info-note { background: var(--accent-soft); padding: 12px 16px; border-radius: 10px; font-size: 14px; color: var(--ink); margin-top: 16px; }
+  .fee-cat { font-family: var(--serif); font-size: 16px; font-weight: 700; color: var(--ink); margin: 18px 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
+  .fee-cat:first-of-type { margin-top: 8px; }
+  .fee-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  .fee-table td { padding: 8px 4px; border-bottom: 1px solid var(--line); }
+  .fee-table td:first-child { color: var(--ink-2); }
+  .fee-table td:last-child { text-align: right; font-weight: 700; color: var(--ink); white-space: nowrap; }
+
+  /* ---------- floating / sticky CTA ---------- */
+  .float {
+    position: fixed; z-index: 45;
+    right: calc(18px + env(safe-area-inset-right, 0px));
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    display: flex; flex-direction: column; gap: 8px;
+    transition: opacity .22s ease, transform .22s ease;
+  }
+  .float.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+  }
+  .float a {
+    width: 64px; height: 64px; border-radius: 50%; display: grid; place-content: center; justify-items: center;
+    text-decoration: none; font-size: 12px; font-weight: 700; line-height: 1.2; gap: 3px;
+    box-shadow: 0 10px 22px -10px rgba(0,0,0,.38);
+  }
+  .float a svg { width: 19px; height: 19px; }
+  .float .f-naver { background: var(--naver); color: #fff; }
+  .float .f-tel { background: var(--btn); color: var(--btn-ink); }
+  .float .f-map { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+  .mbar { display: none; }
+  @media (max-width: 720px) {
+    .float { display: none; }
+    .mbar {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
+      padding: 10px max(12px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+      background: color-mix(in srgb, var(--bg) 94%, transparent); border-top: 1px solid var(--line);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    }
+    .mbar .btn { min-height: 54px; font-size: 17px; border-radius: 12px; }
+    body { padding-bottom: 80px; }
+  }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="goun-logo" viewBox="0 0 514.37 122.44">
+  
+  <g id="rings">
+    <path d="M 116.03 56.03 C 116.03 86.99, 90.95 112.07, 59.99 112.07 C 29.04 112.07, 3.96 86.99, 3.96 56.03 C 3.96 25.08, 29.04 0.00, 59.99 0.00 C 90.95 0.00, 116.03 25.08, 116.03 56.03 Z" fill="none" stroke="#65B729" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 125.14 59.74 C 125.14 90.70, 100.07 115.78, 69.11 115.78 C 38.16 115.78, 13.08 90.70, 13.08 59.74 C 13.08 28.80, 38.16 3.71, 69.11 3.71 C 100.07 3.71, 125.14 28.80, 125.14 59.74 Z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 112.07 63.78 C 112.07 94.72, 86.97 119.81, 56.04 119.81 C 25.08 119.81, 0.00 94.72, 0.00 63.78 C 0.00 32.83, 25.08 7.74, 56.04 7.74 C 86.97 7.74, 112.07 32.83, 112.07 63.78 Z" fill="none" stroke="#F97316" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 118.78 66.41 C 118.78 97.36, 93.70 122.44, 62.74 122.44 C 31.79 122.44, 6.71 97.36, 6.71 66.41 C 6.71 35.45, 31.79 10.37, 62.74 10.37 C 93.70 10.37, 118.78 35.45, 118.78 66.41 Z" fill="none" stroke="#E11474" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="korean-wordmark" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 177.99 40.67 C 179.32 40.67, 180.34 41.05, 181.06 41.81 C 181.77 42.57, 182.13 43.48, 182.13 44.53 L 182.13 72.16 C 182.13 73.73, 181.07 74.48, 178.95 74.44 C 176.83 74.39, 175.78 73.63, 175.78 72.16 L 175.78 46.40 L 175.63 45.78 L 148.56 45.78 C 147.41 45.78, 146.61 45.51, 146.14 44.98 C 145.68 44.46, 145.45 43.84, 145.45 43.15 C 145.45 42.51, 145.68 41.93, 146.14 41.43 C 146.61 40.92, 147.41 40.67, 148.56 40.67 Z M 187.10 83.62 C 188.20 83.62, 189.01 83.88, 189.51 84.38 C 190.02 84.89, 190.28 85.46, 190.28 86.11 C 190.28 86.75, 190.03 87.35, 189.55 87.90 C 189.07 88.46, 188.25 88.73, 187.10 88.73 L 143.59 88.73 C 141.75 88.73, 140.79 87.88, 140.72 86.18 C 140.66 84.48, 141.61 83.62, 143.59 83.62 L 159.54 83.62 L 159.54 83.00 L 159.54 67.12 C 159.54 66.34, 159.87 65.71, 160.51 65.25 C 161.16 64.79, 161.91 64.56, 162.79 64.56 C 163.62 64.56, 164.34 64.81, 164.97 65.29 C 165.59 65.77, 165.90 66.38, 165.90 67.12 L 165.90 83.62 Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M 217.62 61.42 C 219.47 63.33, 221.58 64.28, 223.98 64.28 C 226.37 64.28, 228.51 63.33, 230.40 61.42 C 232.28 59.51, 233.23 57.22, 233.23 54.55 C 233.23 51.79, 232.28 49.45, 230.40 47.54 C 228.51 45.63, 226.37 44.67, 223.98 44.67 C 221.58 44.67, 219.47 45.63, 217.62 47.54 C 215.78 49.45, 214.86 51.79, 214.86 54.55 C 214.86 57.22, 215.78 59.51, 217.62 61.42 M 213.03 44.08 C 216.00 41.21, 219.65 39.77, 223.98 39.77 C 228.35 39.77, 232.01 41.21, 234.96 44.08 C 237.90 46.96, 239.37 50.45, 239.37 54.55 C 239.37 58.60, 237.90 62.07, 234.96 64.94 C 232.01 67.82, 228.35 69.26, 223.98 69.26 C 219.65 69.26, 216.00 67.82, 213.03 64.94 C 210.06 62.07, 208.57 58.60, 208.57 54.55 C 208.57 50.45, 210.06 46.96, 213.03 44.08 M 212.65 100.96 C 211.46 100.96, 210.38 100.62, 209.44 99.96 C 208.50 99.29, 208.02 98.33, 208.02 97.09 L 208.02 85.63 L 206.64 85.63 C 205.49 85.63, 204.69 85.36, 204.22 84.83 C 203.76 84.30, 203.53 83.69, 203.53 83.00 C 203.53 82.36, 203.76 81.78, 204.22 81.28 C 204.69 80.77, 205.49 80.51, 206.64 80.51 L 210.58 80.51 C 211.91 80.51, 212.91 80.86, 213.55 81.55 C 214.20 82.24, 214.52 83.10, 214.52 84.11 L 214.52 95.92 L 240.76 95.92 C 241.95 95.92, 242.82 96.18, 243.35 96.71 C 243.88 97.24, 244.14 97.80, 244.14 98.40 C 244.14 99.04, 243.89 99.63, 243.38 100.16 C 242.87 100.69, 242.05 100.96, 240.90 100.96 Z M 228.46 77.06 L 228.46 77.68 L 228.46 88.46 C 228.46 89.24, 228.15 89.85, 227.53 90.29 C 226.91 90.73, 226.19 90.94, 225.36 90.94 C 224.48 90.94, 223.72 90.73, 223.08 90.29 C 222.43 89.85, 222.11 89.24, 222.11 88.46 L 222.11 77.06 L 202.29 77.06 C 200.31 77.06, 199.35 76.21, 199.43 74.51 C 199.49 72.80, 200.45 71.95, 202.29 71.95 L 245.80 71.95 C 246.90 71.95, 247.71 72.20, 248.22 72.71 C 248.72 73.22, 248.98 73.80, 248.98 74.44 C 248.98 75.08, 248.74 75.68, 248.25 76.23 C 247.77 76.79, 246.95 77.06, 245.80 77.06 Z" fill="#F59E0B" stroke="#F59E0B"/>
+    <path d="M 267.07 46.68 L 267.07 45.98 C 267.07 46.31, 267.05 46.31, 267.00 45.98 L 265.55 45.98 C 264.40 45.98, 263.59 45.72, 263.13 45.19 C 262.67 44.66, 262.45 44.05, 262.45 43.36 C 262.45 42.72, 262.67 42.14, 263.13 41.63 C 263.59 41.13, 264.40 40.88, 265.55 40.88 L 269.49 40.88 C 270.82 40.88, 271.81 41.22, 272.46 41.91 C 273.10 42.60, 273.42 43.43, 273.42 44.40 L 273.42 60.07 L 273.56 60.62 L 298.36 60.62 C 299.55 60.62, 300.40 60.88, 300.91 61.39 C 301.42 61.89, 301.67 62.47, 301.67 63.11 C 301.67 63.80, 301.44 64.41, 300.98 64.94 C 300.52 65.47, 299.69 65.74, 298.50 65.74 L 271.56 65.74 C 270.36 65.74, 269.29 65.38, 268.35 64.66 C 267.40 63.95, 266.93 62.98, 266.93 61.73 L 266.93 46.68 Z M 286.27 76.92 L 286.27 77.55 L 286.27 89.91 C 286.27 90.69, 285.96 91.30, 285.34 91.74 C 284.71 92.18, 283.99 92.39, 283.16 92.39 C 282.29 92.39, 281.53 92.18, 280.88 91.74 C 280.24 91.30, 279.92 90.69, 279.92 89.91 L 279.92 76.92 L 260.99 76.92 C 259.01 76.92, 258.06 76.07, 258.12 74.37 C 258.20 72.66, 259.15 71.81, 260.99 71.81 L 304.50 71.81 C 305.61 71.81, 306.41 72.07, 306.92 72.57 C 307.43 73.08, 307.67 73.65, 307.67 74.30 C 307.67 74.94, 307.44 75.54, 306.95 76.10 C 306.47 76.65, 305.65 76.92, 304.50 76.92 Z" fill="#0284C7" stroke="#0284C7"/>
+    <path d="M 365.90 87.98 C 365.90 88.76, 365.58 89.37, 364.97 89.80 C 364.34 90.24, 363.62 90.46, 362.79 90.46 C 361.91 90.46, 361.15 90.24, 360.51 89.80 C 359.86 89.37, 359.54 88.76, 359.54 87.98 L 359.54 45.78 L 357.74 45.78 C 356.60 45.78, 355.79 45.51, 355.33 44.98 C 354.87 44.46, 354.64 43.84, 354.64 43.15 C 354.64 42.51, 354.87 41.93, 355.33 41.43 C 355.79 40.92, 356.60 40.67, 357.74 40.67 L 362.16 40.67 C 363.36 40.67, 364.28 41.01, 364.93 41.70 C 365.57 42.39, 365.90 43.18, 365.90 44.05 Z M 350.49 58.42 C 350.49 59.48, 350.22 60.35, 349.67 61.04 C 349.12 61.73, 348.03 62.08, 346.42 62.08 L 325.63 62.08 L 325.63 73.40 L 352.77 73.40 C 353.88 73.40, 354.68 73.65, 355.19 74.16 C 355.70 74.67, 355.95 75.25, 355.95 75.89 C 355.95 76.53, 355.71 77.13, 355.22 77.68 C 354.74 78.24, 353.92 78.51, 352.77 78.51 L 323.42 78.51 C 322.13 78.51, 321.12 78.21, 320.38 77.62 C 319.65 77.02, 319.28 76.16, 319.28 75.06 L 319.28 60.97 C 319.28 59.82, 319.60 58.87, 320.25 58.11 C 320.89 57.35, 321.95 56.96, 323.42 56.96 L 344.14 56.96 L 344.14 47.02 L 321.56 47.02 C 320.41 47.02, 319.59 46.75, 319.11 46.19 C 318.62 45.64, 318.38 45.04, 318.38 44.40 C 318.38 43.75, 318.64 43.18, 319.14 42.67 C 319.65 42.16, 320.45 41.91, 321.56 41.91 L 346.42 41.91 C 347.66 41.91, 348.65 42.20, 349.39 42.77 C 350.12 43.35, 350.49 44.23, 350.49 45.43 Z" fill="#84CC16" stroke="#84CC16"/>
+    <path d="M 446.70 87.90 C 446.70 88.64, 446.38 89.25, 445.76 89.74 C 445.14 90.22, 444.41 90.46, 443.59 90.46 C 442.71 90.46, 441.96 90.22, 441.31 89.74 C 440.66 89.25, 440.34 88.64, 440.34 87.90 L 440.34 45.78 L 438.48 45.78 C 437.37 45.78, 436.58 45.50, 436.09 44.95 C 435.61 44.40, 435.37 43.80, 435.37 43.15 C 435.37 42.51, 435.63 41.93, 436.13 41.43 C 436.63 40.92, 437.42 40.67, 438.48 40.67 L 443.03 40.67 C 444.23 40.67, 445.14 41.00, 445.76 41.67 C 446.38 42.33, 446.70 43.11, 446.70 43.98 Z M 401.95 48.75 C 400.06 48.75, 399.09 47.89, 399.04 46.19 C 399.00 44.49, 399.96 43.64, 401.95 43.64 L 413.48 43.64 L 413.48 42.88 L 413.48 38.73 C 413.48 37.95, 413.80 37.34, 414.45 36.90 C 415.09 36.47, 415.85 36.25, 416.72 36.25 C 417.55 36.25, 418.28 36.47, 418.90 36.90 C 419.52 37.34, 419.83 37.95, 419.83 38.73 L 419.83 43.22 L 419.83 43.64 L 430.05 43.64 C 431.94 43.64, 432.92 44.49, 432.99 46.19 C 433.06 47.89, 432.08 48.75, 430.05 48.75 L 421.98 48.75 L 433.16 71.54 C 433.81 72.87, 433.22 74.05, 431.40 75.06 C 429.58 76.07, 428.28 75.80, 427.50 74.23 L 416.52 51.30 L 404.57 74.37 C 403.65 76.12, 402.30 76.44, 400.53 75.34 C 398.76 74.23, 398.24 72.99, 398.98 71.61 L 410.99 48.75 Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M 487.99 41.91 C 489.33 41.91, 490.35 42.29, 491.07 43.05 C 491.78 43.81, 492.14 44.72, 492.14 45.78 L 492.14 67.33 C 492.14 68.89, 491.08 69.65, 488.96 69.60 C 486.84 69.56, 485.78 68.80, 485.78 67.33 L 485.78 47.02 L 464.31 47.02 C 463.16 47.02, 462.35 46.76, 461.89 46.23 C 461.43 45.70, 461.20 45.09, 461.20 44.40 C 461.20 43.75, 461.43 43.18, 461.89 42.67 C 462.35 42.16, 463.16 41.91, 464.31 41.91 Z M 499.46 45.78 L 497.60 45.78 C 496.49 45.78, 495.70 45.50, 495.21 44.95 C 494.73 44.40, 494.49 43.80, 494.49 43.15 C 494.49 42.51, 494.74 41.93, 495.24 41.43 C 495.75 40.92, 496.53 40.67, 497.60 40.67 L 502.15 40.67 C 503.35 40.67, 504.25 41.00, 504.85 41.67 C 505.44 42.33, 505.75 43.13, 505.75 44.05 L 505.75 60.35 L 511.20 60.35 C 512.31 60.35, 513.11 60.60, 513.61 61.11 C 514.12 61.62, 514.37 62.19, 514.37 62.84 C 514.37 63.48, 514.12 64.07, 513.61 64.60 C 513.11 65.13, 512.31 65.39, 511.20 65.39 L 505.75 65.39 L 505.75 66.01 L 505.75 87.98 C 505.75 88.76, 505.43 89.37, 504.81 89.80 C 504.19 90.24, 503.46 90.46, 502.64 90.46 C 501.76 90.46, 501.01 90.24, 500.39 89.80 C 499.77 89.37, 499.46 88.76, 499.46 87.98 L 499.46 78.86 L 462.10 78.86 C 460.21 78.86, 459.24 78.01, 459.20 76.30 C 459.15 74.60, 460.12 73.75, 462.10 73.75 L 471.70 73.75 L 471.70 73.12 L 471.70 62.15 C 471.70 61.41, 472.01 60.80, 472.63 60.32 C 473.25 59.83, 474.00 59.59, 474.87 59.59 C 475.70 59.59, 476.43 59.83, 477.05 60.32 C 477.67 60.80, 477.98 61.41, 477.98 62.15 L 477.98 73.75 L 499.46 73.75 Z" fill="currentColor" stroke="currentColor"/>
+  </g>
+  <g id="emblem-gounnuri">
+    <path d="M 32.76 53.87 C 32.76 54.79, 32.60 55.63, 32.27 56.39 C 31.95 57.16, 31.50 57.81, 30.94 58.36 C 30.38 58.91, 29.72 59.34, 28.96 59.64 C 28.21 59.94, 27.40 60.09, 26.54 60.09 C 25.66 60.09, 24.84 59.93, 24.08 59.62 C 23.33 59.30, 22.67 58.87, 22.11 58.30 C 21.55 57.74, 21.10 57.08, 20.79 56.33 C 20.46 55.57, 20.30 54.75, 20.30 53.87 C 20.30 53.01, 20.46 52.21, 20.77 51.45 C 21.09 50.69, 21.53 50.03, 22.09 49.45 C 22.65 48.89, 23.31 48.45, 24.08 48.12 C 24.84 47.79, 25.66 47.63, 26.54 47.63 C 27.53 47.63, 28.47 47.82, 29.35 48.21 C 30.24 48.59, 30.96 49.10, 31.52 49.71 C 31.68 49.90, 31.76 50.08, 31.74 50.26 C 31.73 50.45, 31.67 50.59, 31.56 50.70 C 31.44 50.80, 31.29 50.86, 31.10 50.87 C 30.91 50.87, 30.74 50.80, 30.58 50.63 C 30.10 50.14, 29.49 49.75, 28.75 49.47 C 28.02 49.19, 27.28 49.05, 26.54 49.05 C 25.84 49.05, 25.19 49.17, 24.60 49.42 C 24.01 49.67, 23.50 50.01, 23.05 50.43 C 22.63 50.88, 22.29 51.39, 22.05 51.97 C 21.81 52.55, 21.69 53.18, 21.69 53.87 C 21.69 54.55, 21.81 55.19, 22.05 55.78 C 22.29 56.38, 22.63 56.89, 23.07 57.32 C 23.50 57.75, 24.01 58.08, 24.61 58.33 C 25.20 58.58, 25.85 58.70, 26.54 58.70 C 27.15 58.70, 27.71 58.60, 28.25 58.40 C 28.79 58.20, 29.26 57.91, 29.68 57.54 C 30.09 57.18, 30.43 56.74, 30.70 56.24 C 30.97 55.73, 31.15 55.17, 31.24 54.57 L 26.32 54.57 C 26.04 54.57, 25.84 54.50, 25.70 54.35 C 25.57 54.20, 25.50 54.03, 25.50 53.85 C 25.50 53.67, 25.57 53.51, 25.71 53.36 C 25.85 53.20, 26.06 53.12, 26.32 53.12 L 32.06 53.12 C 32.27 53.12, 32.43 53.19, 32.56 53.32 C 32.70 53.46, 32.76 53.64, 32.76 53.87" fill="currentColor"/>
+    <path d="M 45.13 54.05 C 45.13 53.37, 45.00 52.73, 44.75 52.14 C 44.49 51.55, 44.15 51.04, 43.72 50.60 C 43.28 50.15, 42.77 49.81, 42.19 49.55 C 41.60 49.30, 40.98 49.17, 40.31 49.17 C 39.62 49.17, 38.97 49.30, 38.38 49.56 C 37.78 49.82, 37.27 50.17, 36.84 50.62 C 36.40 51.06, 36.06 51.57, 35.82 52.16 C 35.58 52.75, 35.45 53.38, 35.45 54.05 C 35.45 54.73, 35.58 55.37, 35.82 55.95 C 36.06 56.54, 36.40 57.05, 36.84 57.48 C 37.27 57.92, 37.78 58.26, 38.38 58.50 C 38.97 58.74, 39.62 58.87, 40.31 58.87 C 40.98 58.87, 41.60 58.74, 42.19 58.50 C 42.77 58.26, 43.28 57.93, 43.72 57.50 C 44.15 57.07, 44.49 56.56, 44.75 55.97 C 45.00 55.38, 45.13 54.74, 45.13 54.05 M 46.53 54.03 C 46.53 54.90, 46.37 55.71, 46.04 56.46 C 45.72 57.22, 45.27 57.87, 44.71 58.42 C 44.15 58.98, 43.49 59.43, 42.73 59.75 C 41.97 60.07, 41.17 60.23, 40.31 60.23 C 39.43 60.23, 38.61 60.07, 37.84 59.75 C 37.08 59.43, 36.42 58.98, 35.86 58.42 C 35.29 57.87, 34.85 57.22, 34.54 56.46 C 34.23 55.71, 34.07 54.90, 34.07 54.03 C 34.07 53.18, 34.23 52.38, 34.54 51.62 C 34.85 50.86, 35.29 50.19, 35.86 49.63 C 36.41 49.06, 37.06 48.60, 37.82 48.27 C 38.59 47.93, 39.42 47.77, 40.31 47.77 C 41.17 47.77, 41.97 47.93, 42.73 48.27 C 43.49 48.60, 44.15 49.05, 44.71 49.61 C 45.27 50.19, 45.72 50.85, 46.04 51.61 C 46.37 52.36, 46.53 53.17, 46.53 54.03" fill="currentColor"/>
+    <path d="M 57.23 55.81 C 57.23 56.43, 57.11 57.00, 56.87 57.53 C 56.63 58.06, 56.30 58.51, 55.88 58.90 C 55.48 59.29, 55.01 59.60, 54.47 59.82 C 53.93 60.04, 53.36 60.15, 52.75 60.15 C 52.12 60.15, 51.54 60.04, 51.00 59.82 C 50.45 59.60, 49.98 59.30, 49.58 58.92 C 49.17 58.53, 48.85 58.08, 48.62 57.56 C 48.39 57.04, 48.28 56.48, 48.28 55.87 L 48.28 48.29 C 48.28 48.05, 48.35 47.87, 48.50 47.75 C 48.65 47.63, 48.80 47.56, 48.98 47.56 C 49.16 47.56, 49.32 47.63, 49.47 47.75 C 49.63 47.87, 49.70 48.05, 49.70 48.29 L 49.70 55.67 C 49.66 56.57, 49.94 57.30, 50.52 57.87 C 51.10 58.44, 51.83 58.72, 52.72 58.72 C 53.16 58.72, 53.57 58.65, 53.95 58.49 C 54.33 58.34, 54.66 58.13, 54.94 57.86 C 55.22 57.58, 55.44 57.25, 55.61 56.89 C 55.76 56.52, 55.85 56.12, 55.85 55.67 L 55.85 48.29 C 55.85 48.05, 55.91 47.87, 56.05 47.75 C 56.20 47.63, 56.35 47.56, 56.53 47.56 C 56.70 47.56, 56.86 47.63, 57.01 47.75 C 57.16 47.87, 57.23 48.05, 57.23 48.29 Z" fill="#F59E0B"/>
+    <path d="M 67.81 59.47 C 67.81 59.69, 67.75 59.87, 67.63 60.00 C 67.50 60.12, 67.34 60.19, 67.14 60.19 L 66.56 60.19 C 66.47 60.19, 66.39 60.18, 66.33 60.16 C 66.27 60.14, 66.22 60.11, 66.16 60.07 C 66.11 60.03, 66.06 59.98, 66.03 59.93 C 66.00 59.87, 65.96 59.81, 65.92 59.75 L 60.94 50.13 L 60.94 59.54 C 60.94 59.80, 60.87 59.99, 60.72 60.11 C 60.58 60.23, 60.42 60.29, 60.26 60.29 C 60.09 60.29, 59.93 60.23, 59.79 60.11 C 59.65 59.99, 59.58 59.80, 59.58 59.54 L 59.58 48.55 C 59.58 48.37, 59.65 48.21, 59.79 48.06 C 59.93 47.90, 60.09 47.83, 60.28 47.83 L 60.96 47.83 C 61.11 47.83, 61.23 47.86, 61.33 47.93 C 61.43 47.99, 61.52 48.09, 61.61 48.21 L 66.40 57.56 L 66.40 48.49 C 66.40 48.23, 66.47 48.04, 66.61 47.92 C 66.75 47.79, 66.92 47.73, 67.10 47.73 C 67.28 47.73, 67.44 47.79, 67.59 47.92 C 67.73 48.04, 67.81 48.23, 67.81 48.49 Z" fill="#F59E0B"/>
+    <path d="M 78.44 59.47 C 78.44 59.69, 78.38 59.87, 78.26 60.00 C 78.14 60.12, 77.98 60.19, 77.78 60.19 L 77.20 60.19 C 77.10 60.19, 77.03 60.18, 76.97 60.16 C 76.91 60.14, 76.85 60.11, 76.80 60.07 C 76.74 60.03, 76.70 59.98, 76.67 59.93 C 76.63 59.87, 76.59 59.81, 76.56 59.75 L 71.58 50.13 L 71.58 59.54 C 71.58 59.80, 71.50 59.99, 71.36 60.11 C 71.21 60.23, 71.06 60.29, 70.90 60.29 C 70.72 60.29, 70.57 60.23, 70.43 60.11 C 70.28 59.99, 70.21 59.80, 70.21 59.54 L 70.21 48.55 C 70.21 48.37, 70.28 48.21, 70.43 48.06 C 70.57 47.90, 70.73 47.83, 70.91 47.83 L 71.60 47.83 C 71.75 47.83, 71.87 47.86, 71.97 47.93 C 72.07 47.99, 72.16 48.09, 72.24 48.21 L 77.04 57.56 L 77.04 48.49 C 77.04 48.23, 77.11 48.04, 77.25 47.92 C 77.39 47.79, 77.55 47.73, 77.74 47.73 C 77.91 47.73, 78.07 47.79, 78.22 47.92 C 78.37 48.04, 78.44 48.23, 78.44 48.49 Z" fill="#0284C7"/>
+    <path d="M 89.84 55.81 C 89.84 56.43, 89.72 57.00, 89.48 57.53 C 89.24 58.06, 88.91 58.51, 88.50 58.90 C 88.09 59.29, 87.63 59.60, 87.08 59.82 C 86.54 60.04, 85.97 60.15, 85.37 60.15 C 84.74 60.15, 84.15 60.04, 83.61 59.82 C 83.07 59.60, 82.60 59.30, 82.20 58.92 C 81.78 58.53, 81.46 58.08, 81.23 57.56 C 81.00 57.04, 80.89 56.48, 80.89 55.87 L 80.89 48.29 C 80.89 48.05, 80.97 47.87, 81.11 47.75 C 81.26 47.63, 81.42 47.56, 81.59 47.56 C 81.77 47.56, 81.93 47.63, 82.09 47.75 C 82.24 47.87, 82.31 48.05, 82.31 48.29 L 82.31 55.67 C 82.28 56.57, 82.55 57.30, 83.13 57.87 C 83.71 58.44, 84.44 58.72, 85.33 58.72 C 85.77 58.72, 86.18 58.65, 86.56 58.49 C 86.94 58.34, 87.27 58.13, 87.55 57.86 C 87.84 57.58, 88.06 57.25, 88.22 56.89 C 88.38 56.52, 88.46 56.12, 88.46 55.67 L 88.46 48.29 C 88.46 48.05, 88.53 47.87, 88.67 47.75 C 88.81 47.63, 88.97 47.56, 89.14 47.56 C 89.31 47.56, 89.47 47.63, 89.62 47.75 C 89.77 47.87, 89.84 48.05, 89.84 48.29 Z" fill="#0284C7"/>
+    <path d="M 99.25 51.36 C 99.25 50.72, 99.03 50.17, 98.58 49.72 C 98.13 49.27, 97.59 49.05, 96.95 49.05 L 93.72 49.05 L 93.72 53.66 L 96.95 53.66 C 97.59 53.66, 98.13 53.45, 98.58 53.02 C 99.03 52.60, 99.25 52.04, 99.25 51.36 M 100.64 51.36 C 100.64 51.81, 100.56 52.25, 100.40 52.65 C 100.24 53.06, 100.03 53.42, 99.77 53.75 C 99.51 54.07, 99.19 54.34, 98.84 54.56 C 98.49 54.78, 98.11 54.94, 97.71 55.03 L 100.40 59.06 C 100.53 59.29, 100.57 59.50, 100.53 59.68 C 100.48 59.86, 100.38 60.00, 100.22 60.09 C 100.07 60.18, 99.90 60.22, 99.71 60.19 C 99.51 60.16, 99.35 60.04, 99.21 59.83 L 95.98 55.05 L 93.72 55.05 L 93.72 59.47 C 93.72 59.73, 93.64 59.93, 93.49 60.06 C 93.35 60.19, 93.19 60.25, 93.01 60.25 C 92.82 60.25, 92.66 60.19, 92.52 60.06 C 92.38 59.93, 92.31 59.73, 92.31 59.47 L 92.31 48.35 C 92.31 48.13, 92.37 47.96, 92.48 47.84 C 92.59 47.71, 92.77 47.65, 93.01 47.65 L 96.95 47.65 C 97.43 47.65, 97.89 47.75, 98.34 47.95 C 98.79 48.15, 99.18 48.42, 99.51 48.77 C 99.86 49.10, 100.14 49.50, 100.34 49.94 C 100.54 50.39, 100.64 50.86, 100.64 51.36" fill="#65B729"/>
+    <path d="M 103.81 59.43 C 103.81 59.68, 103.73 59.87, 103.58 60.00 C 103.43 60.12, 103.26 60.19, 103.09 60.19 C 102.91 60.19, 102.75 60.12, 102.61 60.00 C 102.46 59.87, 102.39 59.68, 102.39 59.43 L 102.39 48.33 C 102.39 48.09, 102.46 47.90, 102.61 47.77 C 102.75 47.65, 102.91 47.59, 103.09 47.59 C 103.26 47.59, 103.43 47.65, 103.58 47.77 C 103.73 47.90, 103.81 48.09, 103.81 48.33 Z" fill="#65B729"/>
+  </g>
+  <g id="emblem-dental-clinic">
+    <path d="M 26.88 74.94 C 26.88 74.39, 26.78 73.87, 26.57 73.39 C 26.37 72.91, 26.09 72.50, 25.74 72.15 C 25.39 71.80, 24.98 71.52, 24.50 71.31 C 24.02 71.11, 23.50 71.00, 22.96 71.00 L 21.60 71.00 L 21.60 78.88 L 22.96 78.88 C 23.50 78.88, 24.02 78.79, 24.50 78.59 C 24.98 78.40, 25.39 78.12, 25.74 77.76 C 26.09 77.41, 26.37 77.00, 26.57 76.51 C 26.78 76.03, 26.88 75.51, 26.88 74.94 M 28.05 74.93 C 28.05 75.65, 27.91 76.32, 27.64 76.94 C 27.36 77.56, 27.00 78.10, 26.54 78.56 C 26.07 79.02, 25.53 79.38, 24.91 79.64 C 24.30 79.90, 23.65 80.03, 22.96 80.03 L 21.05 80.03 C 20.85 80.03, 20.70 79.98, 20.61 79.88 C 20.52 79.78, 20.48 79.64, 20.48 79.44 L 20.48 70.41 C 20.48 70.24, 20.52 70.11, 20.61 70.01 C 20.70 69.92, 20.85 69.88, 21.05 69.88 L 22.96 69.88 C 23.66 69.88, 24.31 70.01, 24.93 70.28 C 25.55 70.54, 26.09 70.90, 26.55 71.36 C 27.02 71.82, 27.38 72.36, 27.65 72.97 C 27.91 73.58, 28.05 74.23, 28.05 74.93" fill="currentColor"/>
+    <path d="M 35.37 75.32 C 35.18 74.79, 34.86 74.35, 34.42 74.01 C 33.99 73.67, 33.50 73.50, 32.97 73.50 C 32.40 73.50, 31.89 73.68, 31.43 74.02 C 30.97 74.36, 30.66 74.80, 30.48 75.32 Z M 36.78 75.89 C 36.78 76.06, 36.72 76.19, 36.62 76.30 C 36.52 76.41, 36.37 76.47, 36.19 76.47 L 30.32 76.47 C 30.34 76.75, 30.42 77.03, 30.57 77.31 C 30.72 77.59, 30.91 77.84, 31.13 78.07 C 31.38 78.28, 31.65 78.47, 31.96 78.61 C 32.27 78.75, 32.61 78.82, 32.97 78.82 C 33.52 78.82, 34.03 78.71, 34.50 78.49 C 34.96 78.27, 35.32 77.93, 35.57 77.46 C 35.64 77.32, 35.75 77.24, 35.90 77.22 C 36.05 77.20, 36.18 77.22, 36.30 77.28 C 36.42 77.36, 36.51 77.47, 36.56 77.61 C 36.61 77.75, 36.58 77.92, 36.47 78.12 C 36.18 78.61, 35.74 79.04, 35.13 79.42 C 34.53 79.79, 33.81 79.98, 32.97 79.98 C 32.43 79.98, 31.94 79.88, 31.48 79.69 C 31.02 79.49, 30.62 79.22, 30.27 78.88 C 29.93 78.54, 29.66 78.13, 29.47 77.68 C 29.27 77.22, 29.17 76.72, 29.17 76.19 C 29.17 75.66, 29.27 75.17, 29.46 74.71 C 29.65 74.25, 29.92 73.84, 30.27 73.50 C 30.61 73.16, 31.01 72.88, 31.47 72.68 C 31.93 72.48, 32.43 72.38, 32.97 72.38 C 33.58 72.38, 34.12 72.50, 34.60 72.75 C 35.07 72.99, 35.47 73.29, 35.78 73.65 C 36.11 74.01, 36.36 74.39, 36.53 74.80 C 36.69 75.20, 36.78 75.56, 36.78 75.89" fill="currentColor"/>
+    <path d="M 45.07 79.42 C 45.07 79.64, 45.01 79.80, 44.89 79.91 C 44.77 80.01, 44.64 80.06, 44.50 80.06 C 44.35 80.06, 44.23 80.01, 44.11 79.91 C 44.00 79.80, 43.94 79.64, 43.94 79.42 L 43.94 75.94 C 43.94 75.27, 43.73 74.69, 43.32 74.23 C 42.90 73.76, 42.36 73.52, 41.70 73.52 C 41.01 73.52, 40.47 73.76, 40.06 74.23 C 39.66 74.69, 39.46 75.26, 39.46 75.91 L 39.46 79.42 C 39.46 79.64, 39.40 79.80, 39.28 79.91 C 39.16 80.01, 39.03 80.06, 38.89 80.06 C 38.74 80.06, 38.62 80.01, 38.50 79.91 C 38.39 79.80, 38.33 79.64, 38.33 79.42 L 38.33 75.89 C 38.33 75.37, 38.42 74.89, 38.60 74.46 C 38.78 74.03, 39.03 73.66, 39.33 73.36 C 39.64 73.05, 40.00 72.82, 40.41 72.65 C 40.81 72.48, 41.24 72.39, 41.70 72.39 C 42.19 72.39, 42.64 72.49, 43.05 72.67 C 43.46 72.86, 43.81 73.11, 44.12 73.44 C 44.41 73.76, 44.65 74.13, 44.82 74.57 C 44.98 75.00, 45.07 75.47, 45.07 75.96 Z" fill="currentColor"/>
+    <path d="M 50.35 79.78 C 50.15 79.94, 49.93 80.04, 49.68 80.08 C 49.43 80.12, 49.18 80.14, 48.94 80.14 C 48.74 80.14, 48.52 80.12, 48.28 80.08 C 48.05 80.04, 47.83 79.94, 47.64 79.80 C 47.44 79.66, 47.28 79.47, 47.15 79.22 C 47.01 78.98, 46.95 78.66, 46.95 78.26 L 46.95 70.50 C 46.95 70.30, 47.01 70.15, 47.13 70.06 C 47.25 69.96, 47.38 69.91, 47.52 69.91 C 47.66 69.91, 47.80 69.96, 47.92 70.06 C 48.05 70.15, 48.11 70.30, 48.11 70.50 L 48.11 72.77 L 49.81 72.77 C 50.04 72.77, 50.21 72.83, 50.33 72.96 C 50.44 73.08, 50.50 73.22, 50.50 73.36 C 50.48 73.50, 50.42 73.63, 50.31 73.75 C 50.19 73.87, 50.03 73.93, 49.81 73.93 L 48.11 73.93 L 48.11 78.26 C 48.11 78.61, 48.21 78.82, 48.42 78.89 C 48.63 78.95, 48.80 78.98, 48.94 78.98 C 49.08 78.98, 49.23 78.97, 49.40 78.93 C 49.58 78.90, 49.75 78.84, 49.94 78.75 C 50.09 78.69, 50.23 78.68, 50.35 78.74 C 50.47 78.79, 50.56 78.88, 50.61 79.00 C 50.67 79.11, 50.67 79.24, 50.64 79.39 C 50.60 79.54, 50.50 79.68, 50.35 79.78" fill="currentColor"/>
+    <path d="M 58.23 76.37 C 58.23 76.00, 58.16 75.65, 58.01 75.32 C 57.86 74.99, 57.67 74.71, 57.43 74.47 C 57.18 74.24, 56.89 74.06, 56.57 73.91 C 56.25 73.77, 55.91 73.70, 55.55 73.70 C 55.17 73.70, 54.81 73.77, 54.50 73.91 C 54.17 74.06, 53.89 74.25, 53.65 74.49 C 53.42 74.73, 53.24 75.01, 53.11 75.33 C 52.97 75.65, 52.90 76.00, 52.90 76.37 C 52.90 76.74, 52.97 77.08, 53.10 77.41 C 53.22 77.73, 53.41 78.01, 53.65 78.25 C 53.89 78.49, 54.17 78.67, 54.50 78.81 C 54.81 78.95, 55.17 79.02, 55.55 79.02 C 55.92 79.02, 56.27 78.95, 56.59 78.81 C 56.91 78.67, 57.19 78.49, 57.45 78.26 C 57.69 78.02, 57.88 77.74, 58.02 77.42 C 58.16 77.10, 58.23 76.75, 58.23 76.37 M 59.39 79.62 C 59.39 79.84, 59.33 80.00, 59.20 80.11 C 59.08 80.22, 58.95 80.27, 58.80 80.27 C 58.66 80.27, 58.53 80.22, 58.41 80.11 C 58.29 80.00, 58.23 79.84, 58.23 79.62 L 58.23 79.16 C 57.87 79.50, 57.46 79.75, 57.00 79.91 C 56.55 80.08, 56.06 80.16, 55.55 80.16 C 55.00 80.16, 54.50 80.06, 54.03 79.87 C 53.57 79.67, 53.18 79.40, 52.85 79.05 C 52.51 78.71, 52.25 78.31, 52.06 77.85 C 51.87 77.38, 51.77 76.89, 51.77 76.37 C 51.77 75.85, 51.87 75.35, 52.06 74.90 C 52.25 74.44, 52.51 74.03, 52.85 73.69 C 53.18 73.35, 53.57 73.08, 54.03 72.88 C 54.50 72.67, 55.00 72.57, 55.55 72.57 C 55.89 72.57, 56.28 72.64, 56.72 72.77 C 57.16 72.90, 57.58 73.12, 57.99 73.42 C 58.38 73.72, 58.71 74.11, 58.98 74.60 C 59.25 75.09, 59.39 75.70, 59.39 76.42 Z" fill="currentColor"/>
+    <path d="M 62.40 79.44 C 62.40 79.66, 62.34 79.82, 62.23 79.93 C 62.11 80.04, 61.99 80.09, 61.86 80.09 C 61.73 80.09, 61.61 80.04, 61.50 79.93 C 61.39 79.82, 61.34 79.66, 61.34 79.44 L 61.34 70.24 C 61.34 70.04, 61.39 69.89, 61.50 69.79 C 61.61 69.68, 61.73 69.63, 61.86 69.63 C 61.99 69.63, 62.11 69.68, 62.23 69.79 C 62.34 69.89, 62.40 70.04, 62.40 70.24 Z" fill="currentColor"/>
+    <path d="M 78.49 77.59 C 78.00 78.39, 77.37 78.99, 76.59 79.39 C 75.82 79.80, 75.01 80.00, 74.16 80.00 C 73.43 80.00, 72.75 79.87, 72.12 79.60 C 71.50 79.34, 70.95 78.98, 70.49 78.51 C 70.03 78.05, 69.68 77.51, 69.42 76.89 C 69.17 76.27, 69.04 75.60, 69.04 74.88 C 69.04 74.18, 69.17 73.52, 69.44 72.89 C 69.71 72.26, 70.07 71.72, 70.53 71.27 C 71.00 70.80, 71.54 70.43, 72.16 70.15 C 72.78 69.88, 73.45 69.74, 74.16 69.74 C 75.04 69.74, 75.87 69.97, 76.64 70.41 C 77.42 70.85, 78.03 71.42, 78.49 72.13 C 78.58 72.29, 78.60 72.45, 78.55 72.59 C 78.50 72.73, 78.41 72.84, 78.28 72.92 C 78.16 72.98, 78.02 73.00, 77.87 72.98 C 77.72 72.96, 77.59 72.87, 77.49 72.70 C 77.07 72.08, 76.57 71.62, 75.99 71.32 C 75.41 71.02, 74.80 70.87, 74.16 70.87 C 73.58 70.87, 73.05 70.98, 72.56 71.19 C 72.08 71.40, 71.66 71.69, 71.30 72.05 C 70.94 72.41, 70.66 72.83, 70.46 73.32 C 70.26 73.80, 70.16 74.32, 70.16 74.88 C 70.16 75.45, 70.27 75.97, 70.47 76.46 C 70.67 76.94, 70.94 77.36, 71.30 77.71 C 71.66 78.07, 72.08 78.35, 72.56 78.54 C 73.05 78.74, 73.58 78.84, 74.16 78.84 C 74.86 78.84, 75.51 78.67, 76.08 78.35 C 76.66 78.02, 77.13 77.56, 77.48 76.97 C 77.57 76.81, 77.70 76.72, 77.85 76.70 C 78.01 76.69, 78.15 76.72, 78.28 76.79 C 78.40 76.87, 78.49 76.98, 78.55 77.13 C 78.61 77.27, 78.59 77.43, 78.49 77.59" fill="currentColor"/>
+    <path d="M 81.37 79.44 C 81.37 79.66, 81.31 79.82, 81.20 79.93 C 81.08 80.04, 80.96 80.09, 80.83 80.09 C 80.70 80.09, 80.58 80.04, 80.47 79.93 C 80.36 79.82, 80.30 79.66, 80.30 79.44 L 80.30 70.24 C 80.30 70.04, 80.36 69.89, 80.47 69.79 C 80.58 69.68, 80.70 69.63, 80.83 69.63 C 80.96 69.63, 81.08 69.68, 81.20 69.79 C 81.31 69.89, 81.37 70.04, 81.37 70.24 Z" fill="currentColor"/>
+    <path d="M 84.69 79.44 C 84.69 79.66, 84.63 79.82, 84.51 79.92 C 84.39 80.03, 84.26 80.08, 84.12 80.08 C 83.96 80.08, 83.83 80.03, 83.72 79.92 C 83.60 79.82, 83.54 79.66, 83.54 79.44 L 83.54 73.11 C 83.54 72.92, 83.60 72.77, 83.72 72.67 C 83.83 72.57, 83.96 72.52, 84.12 72.52 C 84.26 72.52, 84.39 72.57, 84.51 72.67 C 84.63 72.77, 84.69 72.92, 84.69 73.11 Z M 85.03 70.32 C 85.03 70.58, 84.94 70.80, 84.75 70.98 C 84.57 71.16, 84.35 71.25, 84.10 71.25 C 83.84 71.25, 83.62 71.16, 83.44 70.98 C 83.26 70.80, 83.17 70.58, 83.17 70.32 C 83.17 70.06, 83.26 69.85, 83.44 69.66 C 83.62 69.48, 83.84 69.38, 84.10 69.38 C 84.35 69.38, 84.57 69.48, 84.75 69.66 C 84.94 69.85, 85.03 70.06, 85.03 70.32" fill="currentColor"/>
+    <path d="M 93.39 79.42 C 93.39 79.64, 93.33 79.80, 93.21 79.91 C 93.09 80.01, 92.96 80.06, 92.81 80.06 C 92.67 80.06, 92.54 80.01, 92.43 79.91 C 92.32 79.80, 92.26 79.64, 92.26 79.42 L 92.26 75.94 C 92.26 75.27, 92.05 74.69, 91.64 74.23 C 91.22 73.76, 90.68 73.52, 90.02 73.52 C 89.33 73.52, 88.78 73.76, 88.38 74.23 C 87.98 74.69, 87.78 75.26, 87.78 75.91 L 87.78 79.42 C 87.78 79.64, 87.72 79.80, 87.60 79.91 C 87.48 80.01, 87.35 80.06, 87.21 80.06 C 87.06 80.06, 86.94 80.01, 86.82 79.91 C 86.71 79.80, 86.65 79.64, 86.65 79.42 L 86.65 75.89 C 86.65 75.37, 86.74 74.89, 86.92 74.46 C 87.10 74.03, 87.34 73.66, 87.65 73.36 C 87.96 73.05, 88.32 72.82, 88.73 72.65 C 89.13 72.48, 89.56 72.39, 90.02 72.39 C 90.51 72.39, 90.96 72.49, 91.37 72.67 C 91.78 72.86, 92.13 73.11, 92.44 73.44 C 92.73 73.76, 92.97 74.13, 93.13 74.57 C 93.30 75.00, 93.39 75.47, 93.39 75.96 Z" fill="currentColor"/>
+    <path d="M 96.54 79.44 C 96.54 79.66, 96.48 79.82, 96.36 79.92 C 96.24 80.03, 96.11 80.08, 95.97 80.08 C 95.82 80.08, 95.68 80.03, 95.57 79.92 C 95.46 79.82, 95.40 79.66, 95.40 79.44 L 95.40 73.11 C 95.40 72.92, 95.46 72.77, 95.57 72.67 C 95.68 72.57, 95.82 72.52, 95.97 72.52 C 96.11 72.52, 96.24 72.57, 96.36 72.67 C 96.48 72.77, 96.54 72.92, 96.54 73.11 Z M 96.89 70.32 C 96.89 70.58, 96.79 70.80, 96.61 70.98 C 96.42 71.16, 96.21 71.25, 95.96 71.25 C 95.69 71.25, 95.47 71.16, 95.29 70.98 C 95.11 70.80, 95.02 70.58, 95.02 70.32 C 95.02 70.06, 95.11 69.85, 95.29 69.66 C 95.47 69.48, 95.69 69.38, 95.96 69.38 C 96.21 69.38, 96.42 69.48, 96.61 69.66 C 96.79 69.85, 96.89 70.06, 96.89 70.32" fill="currentColor"/>
+    <path d="M 105.11 74.26 C 105.22 74.43, 105.25 74.59, 105.22 74.73 C 105.18 74.87, 105.10 74.98, 105.00 75.04 C 104.88 75.12, 104.74 75.14, 104.59 75.12 C 104.44 75.10, 104.29 75.01, 104.16 74.85 C 103.86 74.49, 103.53 74.21, 103.17 74.00 C 102.82 73.80, 102.42 73.70, 101.99 73.70 C 101.62 73.70, 101.27 73.77, 100.96 73.91 C 100.64 74.04, 100.37 74.23, 100.14 74.45 C 99.91 74.69, 99.73 74.97, 99.60 75.28 C 99.47 75.59, 99.41 75.92, 99.41 76.28 C 99.41 76.66, 99.47 77.00, 99.60 77.31 C 99.73 77.63, 99.91 77.90, 100.16 78.13 C 100.38 78.37, 100.66 78.56, 100.98 78.69 C 101.29 78.82, 101.63 78.88, 101.99 78.88 C 102.49 78.88, 102.93 78.77, 103.31 78.53 C 103.69 78.30, 103.97 78.02, 104.13 77.71 C 104.21 77.57, 104.32 77.49, 104.47 77.47 C 104.61 77.46, 104.75 77.49, 104.87 77.56 C 104.99 77.64, 105.08 77.74, 105.14 77.88 C 105.19 78.02, 105.18 78.17, 105.08 78.33 C 104.82 78.78, 104.42 79.17, 103.90 79.51 C 103.38 79.86, 102.75 80.03, 102.02 80.03 C 101.49 80.03, 100.99 79.94, 100.53 79.75 C 100.07 79.57, 99.68 79.31, 99.34 78.97 C 99.01 78.63, 98.75 78.23, 98.56 77.77 C 98.37 77.30, 98.27 76.80, 98.27 76.25 C 98.27 75.76, 98.37 75.29, 98.55 74.85 C 98.74 74.40, 99.00 74.01, 99.34 73.67 C 99.66 73.33, 100.06 73.06, 100.51 72.86 C 100.98 72.66, 101.47 72.56, 102.02 72.56 C 102.66 72.56, 103.25 72.71, 103.79 73.01 C 104.33 73.32, 104.78 73.74, 105.11 74.26" fill="currentColor"/>
+  </g>
+</symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+    <symbol id="i-naver" viewBox="0 0 24 24"><path fill="currentColor" d="M16.3 12.8 7.4 0H0v24h7.7V11.2L16.6 24H24V0h-7.7z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="고운누리치과 처음으로"><svg role="img" aria-label="고운누리치과"><use href="#goun-logo"/></svg></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#philosophy">진료 철학</a>
+      <a href="#doctor">원장 소개</a>
+      <a href="#services">진료과목</a>
+      <a href="#guestbook">자필 방명록</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#visit">오시는 길</a>
+      <a class="nav-cta" href="https://booking.naver.com/booking/13/bizes/861571" target="_blank" rel="noopener">네이버 예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="where r1">역곡역 2번 북부 출구 도보 3분 · 역곡상상시장 입구 바로 옆</p>
+      <div class="orbit">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <g><circle cx="102" cy="97" r="94" style="stroke:var(--ring-1)"/></g>
+          <g><circle cx="98" cy="100" r="95" style="stroke:var(--ring-2)"/></g>
+          <g><circle cx="97" cy="103" r="94" style="stroke:var(--ring-3)"/></g>
+          <g><circle cx="103" cy="103" r="93" style="stroke:var(--ring-4)"/></g>
+        </svg>
+        <div class="inner">
+          <div class="hero-brand r2"><span>고</span><span style="color:#F59E0B">운</span><span style="color:#0284C7">누</span><span style="color:#65B729">리</span><span>치과</span></div>
+          <h1><span class="ln r2">2009년부터,</span><span class="ln r3">변함없이 같은 자리에서</span></h1>
+          <p class="hero-sub r4">미국 미시간대 치과대학원(치의학 박사) 출신 <b>통합치의학과 전문의</b>가 직접 진료하고, 꼭 필요한 치료만 권합니다.</p>
+        </div>
+      </div>
+      <p class="hero-sub out r4">미국 미시간대 치과대학원(치의학 박사) 출신 <b>통합치의학과 전문의</b>가 직접 진료하고, 꼭 필요한 치료만 권합니다.</p>
+      <div class="hero-ctas r5">
+        <a class="btn btn-naver" href="https://booking.naver.com/booking/13/bizes/861571" target="_blank" rel="noopener"><svg><use href="#i-naver"/></svg>네이버로 예약하기</a>
+        <a class="btn btn-line" href="tel:032-349-2875"><svg><use href="#i-phone"/></svg>032-349-2875</a>
+      </div>
+      <div class="today r5" id="today" data-state="unknown">
+        <span class="state" id="today-state">진료시간 안내</span>
+        <span id="today-hours">월·화·목·금 10시 · 토 10시–14시 · 화요일 밤 9시까지</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTS -->
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><span class="k">자격</span><span class="v">보건복지부 인증<br>통합치의학과 전문의</span></li>
+        <li><span class="k">면허</span><span class="v">한국 · 미국<br>치과의사 복수 면허</span></li>
+        <li><span class="k">학위</span><span class="v">미국 미시간대<br>치과대학원 치의학 박사</span></li>
+        <li><span class="k">야간진료</span><span class="v">매주 화요일<br>밤 9시까지</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PHILOSOPHY -->
+  <section class="block statement" id="philosophy">
+    <div class="wrap">
+      <div>
+        <div class="kicker">진료 철학</div>
+        <blockquote>한 번 뽑은 치아는<br>다시 자라지 않습니다.</blockquote>
+      </div>
+      <div class="body">
+        <p>아무리 뛰어난 보철물이나 임플란트도, 타고난 자연치아를 온전히 대신할 수는 없습니다.</p>
+        <p>그래서 고운누리치과는 <strong>무조건 뽑거나 많이 깎는 치료를 권하지 않습니다.</strong> 당장 편한 길보다, 손이 조금 더 가고 시간이 더 걸리더라도 환자분의 치아를 1년이라도 더 건강하게 쓰실 수 있는 보존 치료를 먼저 생각합니다.</p>
+        <p>정말 살릴 수 없는 치아라면, 그때는 정직하게 말씀드립니다.</p>
+        <div class="sig">고운누리치과 대표원장<b>오서진</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER OF CARE -->
+  <section class="block">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">진료 순서</div>
+        <h2 class="sec-title">우리는 이 순서를 지킵니다</h2>
+        <p class="sec-lead">다른 치과에서 "빼야 한다"는 말을 들으셨더라도, 결정하시기 전에 한 번 더 확인해 보세요.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="order"><b>1</b>먼저</div>
+          <h3>충분히 설명합니다</h3>
+          <p>3D CT 영상을 모니터로 함께 보면서 어떤 치아가 어떤 상태인지 알기 쉽게 설명드립니다. 치료 계획과 비용도 시작하기 전에 투명하게 상의합니다.</p>
+        </article>
+        <article class="step">
+          <div class="order"><b>2</b>그리고</div>
+          <h3>살릴 수 있으면 살립니다</h3>
+          <p>뿌리와 잇몸뼈가 버텨준다면 뽑을 이유가 없습니다. 꼼꼼한 신경치료, 잇몸치료, 최소한으로 깎는 인레이·크라운으로 내 치아를 지킵니다.</p>
+        </article>
+        <article class="step last">
+          <div class="order"><b>3</b>마지막에</div>
+          <h3>임플란트를 권합니다</h3>
+          <p>정말 살릴 수 없을 때만 권해드립니다. 3D 모의수술로 정밀하게 심고, 만 65세 이상은 건강보험으로 평생 2개까지 가능합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR -->
+  <section class="block doctor" id="doctor">
+    <div class="wrap">
+      <div class="doc-card">
+        <img src="img/doctor.jpg" alt="오서진 대표원장" width="720" height="720" loading="lazy">
+        <div class="cap">
+          <div class="t">대표원장 · 치의학 박사</div>
+          <div class="n">오서진<small>통합치의학과 전문의</small></div>
+        </div>
+      </div>
+      <div>
+        <div class="kicker">원장 소개</div>
+        <h2>"가까운 동네 치과지만,<br>기준은 언제나 높게"</h2>
+        <p class="say">미국 미시간대 치과대학원에서 공부하며 익힌 근거 중심 진료(Evidence-Based Dentistry) 기준을 그대로 지킵니다. 대표원장이 직접 1:1로 진료하고, 3D CT 영상으로 충분히 소통한 뒤에 치료를 시작합니다.</p>
+        <p class="say">진료는 기술만으로 완성되지 않는다고 믿습니다. 꼭 필요한 치료만, 가족을 대하듯 정직하게 하겠습니다.</p>
+        <ul class="creds">
+          <li><b>보건복지부 인증 전문의</b><span>통합치의학과 전문의 자격</span></li>
+          <li><b>미국 미시간대학교 치과대학원</b><span>치의학 박사 졸업</span></li>
+          <li><b>한국 · 미국 복수 면허</b><span>대한민국 · 미국 치과의사 면허</span></li>
+          <li><b>미국 학부 생물학 전공</b><span>Biology 학사 졸업</span></li>
+          <li><b>대한통합치과학회</b><span>정회원</span></li>
+          <li><b>근거 중심 치의학</b><span>미국 임상 가이드라인 준수</span></li>
+        </ul>
+        <div class="news">
+          <button type="button" class="news-thumb" id="news-open" aria-label="미시간대 관련 신문기사 크게 보기"><img src="img/michigan_news.jpg" alt="치의신보 미시간대 치과대학 관련 기사 캡처" width="757" height="1024" loading="lazy"></button>
+          <div class="news-text">
+            <span>치의신보 보도</span>
+            <b>미국 미시간대 치과대학 관련 기사</b>
+            <div class="news-links"><button type="button" id="news-open-2">기사 크게 보기</button><a href="https://www.dailydental.co.kr/news/article.html?no=105553" target="_blank" rel="noopener">기사 원문 →</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">진료과목</div>
+        <h2 class="sec-title">어떤 치료가 필요하세요?</h2>
+        <p class="sec-lead">아이부터 어르신까지, 과잉진료 없이 꼭 필요한 치료만 합니다. 자연치아를 지키는 치료부터 소개합니다.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc first">
+          <div class="top"><img src="img/icon_cavity.png" alt="" width="72" height="72"><span class="tag">자연치아 보존</span></div>
+          <h3>충치 · 신경 · 보존치료</h3>
+          <p>무조건 깎거나 씌우지 않습니다. 상한 부분만 작게 덜어내고 레진·인레이로 메우며, 꼼꼼한 신경치료로 내 치아를 오래 지킵니다.</p>
+          <ul><li>치아를 적게 깎는 미세 수복</li><li>재감염을 막는 정밀 신경치료</li><li>덜 아픈 스케일링 (건강보험)</li></ul>
+        </article>
+        <article class="svc">
+          <div class="top"><img src="img/icon_gum.png" alt="" width="72" height="72"><span class="tag">치아의 기반</span></div>
+          <h3>잇몸 · 치주 치료</h3>
+          <p>잇몸뼈가 무너지면 멀쩡한 치아도 흔들립니다. 피나고 붓는 잇몸을 방치하지 않고 단계별로 치료해 치아의 기반을 지킵니다.</p>
+          <ul><li>잇몸 출혈 · 붓기 · 입냄새 원인 진단</li><li>뿌리까지 소독하는 치근활택술</li><li>3~6개월 주기 맞춤 관리</li></ul>
+        </article>
+        <article class="svc">
+          <div class="top"><img src="img/icon_implant.png" alt="" width="72" height="72"><span class="tag">정말 필요할 때</span></div>
+          <h3>3D 정밀 임플란트</h3>
+          <p>3D CT와 구강 스캐너로 잇몸뼈 두께와 신경 위치를 미리 분석한 뒤 심습니다. 출혈과 오차를 줄여 어르신도 안심하고 받으실 수 있습니다.</p>
+          <ul><li>컴퓨터 모의수술 맞춤 가이드</li><li>뼈이식 · 상악동 거상술</li><li>만 65세 이상 건강보험 적용</li></ul>
+        </article>
+        <article class="svc">
+          <div class="top"><img src="img/icon_denture.png" alt="" width="72" height="72"><span class="tag">편하게 씹는</span></div>
+          <h3>맞춤 틀니 · 보철</h3>
+          <p>헐겁거나 잇몸을 눌러 아픈 틀니의 불편을 덜어드립니다. 잇몸 모양과 맞물림을 정밀하게 본떠 씹는 힘이 고르게 실리도록 만듭니다.</p>
+          <ul><li>전체 · 부분 · 임플란트 틀니</li><li>만 65세 이상 틀니 건강보험 적용</li><li>정기 점검과 수리 · 조정</li></ul>
+        </article>
+        <article class="svc">
+          <div class="top"><img src="img/icon_wisdom.png" alt="" width="72" height="72"><span class="tag">대학병원 대기 없이</span></div>
+          <h3>안심 사랑니 발치</h3>
+          <p>3D CT로 신경관과의 거리를 입체로 확인하고, 깊이 묻힌 사랑니도 대표원장이 직접 당일 발치합니다. 작게 절개해 붓기와 통증을 줄입니다.</p>
+          <ul><li>대표원장 직접 당일 발치</li><li>3D CT 신경관 입체 분석</li><li>화요일 야간진료로 퇴근 후 가능</li></ul>
+        </article>
+        <article class="svc">
+          <div class="top"><img src="img/icon_prevent.png" alt="" width="72" height="72"><span class="tag">첫 치과 경험</span></div>
+          <h3>우리 아이 예방치과</h3>
+          <p>첫 치과 경험이 평생 치아 습관을 만듭니다. 무섭지 않은 분위기에서 불소 도포, 홈메우기, 영구치 교환기 검진을 진행합니다.</p>
+          <ul><li>불소 도포 · 실란트</li><li>유치 · 영구치 교환기 검진</li><li>턱 성장 변화 조기 확인</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUESTBOOK -->
+  <section class="block guest" id="guestbook">
+    <div class="wrap">
+      <div class="guest-head">
+        <div class="sec-head">
+          <div class="kicker">진료실 자필 방명록</div>
+          <h2 class="sec-title">두려움이 안도로 바뀐 순간</h2>
+          <p class="sec-lead">진료실 데스크에 놓아둔 실물 방명록에, 환자분들이 치료를 마치고 직접 손으로 적어주신 기록입니다.</p>
+        </div>
+        <div class="scroller-ctrl">
+          <button type="button" id="g-prev" aria-label="이전 방명록">←</button>
+          <button type="button" id="g-next" aria-label="다음 방명록">→</button>
+        </div>
+      </div>
+      <div class="scroller" id="g-scroller" tabindex="0" aria-label="자필 방명록 목록"></div>
+      <p class="guest-foot">카드를 누르면 손글씨 원본을 크게 보실 수 있습니다. 실물 방명록은 진료실 데스크에서 누구나 펼쳐보실 수 있습니다.</p>
+    </div>
+  </section>
+
+  <dialog class="paper" id="news-viewer" aria-label="미시간대 관련 신문기사">
+    <button class="viewer-close" type="button" id="news-close" aria-label="닫기">✕</button>
+    <img src="img/michigan_news.jpg" alt="치의신보 미시간대 치과대학 관련 기사 전체" width="757" height="1024">
+  </dialog>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="v-title">
+    <button class="viewer-close" type="button" id="v-close" aria-label="닫기">✕</button>
+    <div class="viewer-inner">
+      <img id="v-img" src="" alt="">
+      <div class="viewer-text">
+        <div class="tag" id="v-tag"></div>
+        <h3 id="v-title"></h3>
+        <p id="v-text"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap faq-wrap">
+      <div class="faq-side">
+        <div class="kicker">자주 묻는 질문</div>
+        <h2 class="sec-title">진료실에서<br>가장 많이 듣는 질문</h2>
+        <p class="sec-lead">오서진 대표원장이 직접 답했습니다. 더 궁금하신 점은 전화로 편하게 물어보세요.</p>
+        <a class="btn btn-dark" href="tel:032-349-2875"><svg><use href="#i-phone"/></svg>032-349-2875</a>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>충치가 신경까지 닿았는데, 꼭 씌우거나 뽑아야 하나요?</summary>
+          <div class="a">
+            <p>치아 뿌리와 잇몸뼈가 온전하다면 뽑을 이유가 없습니다. 고운누리치과는 <strong>자연치아 보존을 제1원칙</strong>으로 합니다.</p>
+            <p>상한 신경 조직만 꼼꼼히 소독하고 막는 정밀 신경치료를 한 뒤, 덜 깎는 세라믹 인레이나 지르코니아 크라운으로 보호하면 내 치아를 10년 이상 더 쓰실 수 있습니다.</p>
+          </div>
+        </details>
+        <details>
+          <summary>만 65세 이상 임플란트 건강보험은 어떻게 되나요?</summary>
+          <div class="a">
+            <p>만 65세 이상 어르신은 <strong>평생 2개까지 본인부담 30%</strong>로 건강보험 임플란트를 받으실 수 있습니다.</p>
+            <p>정품 픽스처로 심고 6개월마다 검진과 스케일링을 꾸준히 받으시면 15~20년 이상 튼튼하게 쓰실 수 있습니다. 정기 사후관리도 함께 해드립니다.</p>
+          </div>
+        </details>
+        <details>
+          <summary>마취 주사가 너무 아픈데, 덜 아프게 맞을 수 있나요?</summary>
+          <div class="a">
+            <p>네. 통증에 예민하신 분들을 위해 <strong>2단계 무통 마취</strong>를 합니다.</p>
+            <p>바늘이 들어갈 자리에 먼저 바르는 마취 연고로 따끔함을 줄이고, 체온과 같은 온도의 약을 일정한 압력으로 천천히 넣어 주는 디지털 무통 마취기로 뻐근한 압력을 줄입니다.</p>
+            <p class="note-line">마취 후 2~3시간은 감각이 둔하니, 입술이나 볼을 씹지 않도록 식사는 잠시 미뤄 주세요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>깊이 묻힌 사랑니인데, 대학병원에 안 가고 당일 뽑을 수 있나요?</summary>
+          <div class="a">
+            <p>가능합니다. <strong>3D CT로 아래턱 신경관과의 위치를 입체로 확인</strong>하고 작게 절개해 뽑기 때문에 주변 조직 손상을 줄일 수 있습니다. 대학병원 대기 없이 대표원장이 직접 당일 발치해 드립니다.</p>
+            <p class="note-line">발치 후 48시간은 10분 간격으로 냉찜질하시고, 음료는 빨대 없이 컵으로 드세요.</p>
+          </div>
+        </details>
+        <details>
+          <summary>직장인인데 야간이나 주말에도 진료하나요?</summary>
+          <div class="a">
+            <p><strong>매주 화요일은 밤 9시까지</strong> 야간진료를 합니다. 토요일은 점심시간 없이 오후 2시까지 진료합니다.</p>
+            <p>네이버 예약이나 전화(032-349-2875)로 미리 예약하시면 기다리는 시간을 줄일 수 있습니다.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="block visit" id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">오시는 길</div>
+        <h2 class="sec-title">역곡역 2번 북부 출구에서 걸어서 3분</h2>
+        <p class="sec-lead">1호선 역곡역 2번 북부 출구에서 역곡상상시장 방면으로 약 260m, 걸어서 3분입니다. 실제 길을 따라 찍은 영상으로 미리 확인해 보세요.</p>
+      </div>
+      <div class="route-wrap">
+        <div class="player">
+          <video id="route-video" src="video/route_clean.mp4" poster="video/route_clean_poster.jpg" muted loop playsinline preload="metadata" aria-label="역곡역 2번 북부 출구에서 고운누리치과까지 걸어오는 길 영상"></video>
+          <span class="badge">도보 3분 · 260m</span>
+          <button class="ctl" type="button" id="route-toggle" aria-pressed="false">▶ 길 안내 재생</button>
+          <div class="bar" aria-hidden="true"><i id="route-bar"></i></div>
+        </div>
+        <div>
+          <ol class="legs" id="route-legs">
+          <li><button type="button" data-t="0"><span class="n">1</span><span><b>역곡역 2번 북부 출구 나오기</b><span class="d">1호선 2번 북부 출구 계단으로 내려옵니다.</span></span></button></li>
+          <li><button type="button" data-t="2.5"><span class="n">2</span><span><b>광장 왼쪽 배스킨라빈스 방향</b><span class="d">김밥천국과 배스킨라빈스 앞 은행나무길로 들어섭니다.</span></span></button></li>
+          <li><button type="button" data-t="5.0"><span class="n">3</span><span><b>상가 보행로 따라 직진</b><span class="d">과일가게를 지나 역곡북부역 사거리 쪽으로 걷습니다.</span></span></button></li>
+          <li><button type="button" data-t="8.75"><span class="n">4</span><span><b>사거리 횡단보도 건너기</b><span class="d">파리바게뜨 방향 횡단보도를 건너 시장 골목으로 들어갑니다.</span></span></button></li>
+          <li><button type="button" data-t="12.5"><span class="n">5</span><span><b>MG새마을금고 앞 직진</b><span class="d">새마을금고를 지나 앞 횡단보도까지 40m 직진합니다.</span></span></button></li>
+          <li class="last"><button type="button" data-t="16.25"><span class="n">도착</span><span><b>피자스쿨 건물 2층</b><span class="d">역곡상상시장 입구 바로 옆, 1층 피자스쿨 건물 2층입니다.</span></span></button></li>
+          </ol>
+          <p class="legs-tip">구간을 누르면 영상이 그 장면으로 넘어갑니다.</p>
+        </div>
+      </div>
+
+      <div class="visit-grid">
+        <div class="info">
+          <div class="row"><div class="lab">주소</div><div class="val">경기도 부천시 부일로 747, 2층<span class="sub">역곡동 82-6 · 피자스쿨 2층 · 역곡상상시장 입구 바로 옆</span></div></div>
+          <div class="row"><div class="lab">전화</div><div class="val"><span class="phone">032-349-2875</span><span class="sub">예약 · 상담 · 치료 문의</span></div></div>
+          <div class="row"><div class="lab">지하철</div><div class="val">1호선 역곡역 2번 북부 출구<span class="sub">도보 3분 · 약 260m</span></div></div>
+          <div class="row"><div class="lab">주차</div><div class="val">인근 덕평주차장 무료 주차 지원<span class="sub">내원하시면 데스크에 말씀해 주세요</span></div></div>
+          <div class="actions">
+            <a class="btn btn-naver" href="https://booking.naver.com/booking/13/bizes/861571" target="_blank" rel="noopener"><svg><use href="#i-naver"/></svg>네이버 예약</a>
+            <a class="btn btn-line" href="https://map.naver.com/p/search/%EA%B3%A0%EC%9A%B4%EB%88%84%EB%A6%AC%EC%B9%98%EA%B3%BC%20%EC%97%AD%EA%B3%A1" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>네이버 지도로 길찾기</a>
+          </div>
+        </div>
+        <div>
+          <table class="hours" id="hours">
+            <caption>진료시간</caption>
+            <tbody>
+              <tr data-days="1"><th>월요일</th><td>오전 10:00 – 오후 7:00</td></tr>
+              <tr data-days="2"><th>화요일 <span style="color:var(--accent);font-size:14px">야간</span></th><td>오전 10:00 – <b style="color:var(--ink)">밤 9:00</b></td></tr>
+              <tr data-days="3" class="off"><th>수요일</th><td>휴진</td></tr>
+              <tr data-days="4"><th>목요일</th><td>오전 10:00 – 오후 7:00</td></tr>
+              <tr data-days="5"><th>금요일</th><td>오전 10:00 – 오후 7:00</td></tr>
+              <tr data-days="6"><th>토요일</th><td>오전 10:00 – 오후 2:00 <span style="font-size:14px;color:var(--ink-3)">(점심시간 없음)</span></td></tr>
+              <tr data-days="0" class="off"><th>일요일 · 공휴일</th><td>휴진</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">평일 점심시간 <b>12:30 – 14:00</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="block closing">
+    <div class="wrap">
+      <h2>뽑기 전에, 한 번 더 확인해 보세요</h2>
+      <p>다른 곳에서 발치나 임플란트를 권유받으셨다면 사진을 가지고 오셔도 좋습니다.</p>
+      <div class="ctas">
+        <a class="btn btn-naver" href="https://booking.naver.com/booking/13/bizes/861571" target="_blank" rel="noopener"><svg><use href="#i-naver"/></svg>네이버로 예약하기</a>
+        <a class="btn btn-dark" href="tel:032-349-2875"><svg><use href="#i-phone"/></svg>전화 032-349-2875</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <a href="#top" class="logo" aria-label="고운누리치과 처음으로"><svg role="img" aria-label="고운누리치과"><use href="#goun-logo"/></svg></a>
+      <nav aria-label="하단 메뉴">
+        <button type="button" data-info-modal="privacy">개인정보처리방침</button>
+        <button type="button" data-info-modal="terms">이용약관</button>
+        <button type="button" id="nonpay-open" data-info-modal="nonpay">비급여 진료비 안내</button>
+      </nav>
+    </div>
+    <p>고운누리치과의원 · 대표원장 오서진 · 경기도 부천시 부일로 747, 2층 (역곡동 82-6) · 대표전화 032-349-2875</p>
+    <p>사업자등록번호 622-93-05976</p>
+    <p>© 2026 고운누리치과의원</p>
+  </div>
+</footer>
+
+<dialog class="info-modal" id="info-viewer" aria-labelledby="iv-title">
+  <button class="viewer-close" type="button" id="iv-close" aria-label="닫기">✕</button>
+  <h3 id="iv-title"></h3>
+  <div id="iv-body"></div>
+</dialog>
+
+<div class="float" aria-label="빠른 연락">
+  <a class="f-naver" href="https://booking.naver.com/booking/13/bizes/861571" target="_blank" rel="noopener"><svg><use href="#i-naver"/></svg>예약</a>
+  <a class="f-tel" href="tel:032-349-2875"><svg><use href="#i-phone"/></svg>전화</a>
+  <a class="f-map" href="#visit"><svg><use href="#i-pin"/></svg>오시는 길</a>
+</div>
+<div class="mbar">
+  <a class="btn btn-dark" href="tel:032-349-2875"><svg><use href="#i-phone"/></svg>전화 상담</a>
+  <a class="btn btn-naver" href="https://booking.naver.com/booking/13/bizes/861571" target="_blank" rel="noopener"><svg><use href="#i-naver"/></svg>네이버 예약</a>
+</div>
+
+<script>
+(function () {
+  /* ---------- 오늘 진료 상태 (한국 시간 기준) ---------- */
+  var sched = { 0: null, 1: [600, 1140], 2: [600, 1260], 3: null, 4: [600, 1140], 5: [600, 1140], 6: [600, 840] };
+  var lunch = [750, 840];
+  function fmt(m) { var h = Math.floor(m / 60), mm = m % 60; return h + ':' + (mm < 10 ? '0' + mm : mm); }
+  function seoulNow() {
+    try {
+      var p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Seoul', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+      var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+      var d = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[o.weekday];
+      return { day: d, min: parseInt(o.hour, 10) * 60 + parseInt(o.minute, 10) };
+    } catch (e) { var n = new Date(); return { day: n.getDay(), min: n.getHours() * 60 + n.getMinutes() }; }
+  }
+  function nextOpenDay(d) {
+    var names = ['일', '월', '화', '수', '목', '금', '토'];
+    for (var i = 1; i <= 7; i++) { var k = (d + i) % 7; if (sched[k]) return (i === 1 ? '내일' : names[k] + '요일') + ' 오전 10시'; }
+    return '';
+  }
+  function render() {
+    var now = seoulNow(), s = sched[now.day], box = document.getElementById('today');
+    var st = document.getElementById('today-state'), hr = document.getElementById('today-hours');
+    var state, label, hours;
+    if (!s) { state = 'closed'; label = '오늘은 휴진'; hours = '다음 진료 ' + nextOpenDay(now.day); }
+    else {
+      hours = '오늘 ' + fmt(s[0]) + ' – ' + fmt(s[1]) + (now.day === 2 ? ' (화요일 야간진료)' : '') + (now.day !== 6 ? ' · 점심 12:30–14:00' : ' · 점심시간 없음');
+      if (now.min < s[0]) { state = 'soon'; label = '오전 10시 진료 시작'; }
+      else if (now.min >= s[1]) { state = 'closed'; label = '오늘 진료 마감'; hours = '다음 진료 ' + nextOpenDay(now.day); }
+      else if (now.day !== 6 && now.min >= lunch[0] && now.min < lunch[1]) { state = 'lunch'; label = '점심시간 · 2시에 다시 진료'; }
+      else { state = 'open'; label = '지금 진료 중'; }
+    }
+    box.setAttribute('data-state', state); st.textContent = label; hr.textContent = hours;
+    var rows = document.querySelectorAll('#hours tr');
+    for (var i = 0; i < rows.length; i++) rows[i].classList.toggle('is-today', rows[i].getAttribute('data-days') === String(now.day));
+  }
+  render(); setInterval(render, 60000);
+
+  /* ---------- 자필 방명록 ---------- */
+  var notes = [
+    { img: 'img/guest_cover.jpg', cover: true, tag: '누적 400여 편', title: '진료실 실물 방명록 「사랑니와 이별하는 순간」', short: '진료실 데스크에 늘 놓여 있는 실물 노트입니다. 치료를 마친 환자분들이 직접 남겨주셨습니다.', text: '고운누리치과 진료실 데스크에 늘 놓여 있는 실물 방명록입니다.\n\n400여 분이 넘는 환자분들이 두려움을 이겨내고 치료를 마친 뒤, 직접 손글씨로 안도와 감사의 마음을 남겨주셨습니다.' },
+    { img: 'img/guest_01.jpg', tag: '사랑니 4개 발치', title: '충치 검사 왔다가 사랑니까지', short: '사랑니 4개 다 발치했는데, 하나도 안 아프고 잘 뽑아 주셨어요. 진통제 한 알도 안 먹었습니다.', text: '사랑니 4개 다 발치 했는데, 하나도 안 아프고 잘 뽑아 주셨어요.\n\n충치검사랑 스케일링 하러 방문했다가 잇몸이 살짝 덮여있는 제 사랑니가 가끔 부어오르고 썩어간다는 것 단번에 캐치해주셔서,\n쿨~하게 당일날 바로 뽑았는데, 진짜 "1"도 안아팠어요. ㅎㅎ\n그리고 단시간에 싹 뽑아주셨어요.\n\n얼마나 잘 치료해주셨는지, 저 진통제 한 알도 안먹었습니다. (^^)\n다들 친절하신것도 최고!! ♡\n마지막 남은 사랑니야 잘가~ 안녕!' },
+    { img: 'img/guest_02.jpg', tag: '미루고 미루다 오신 분', title: '겁 잔뜩 먹고 왔는데', short: '발치 전문 치과를 가야 한대서 미루고 미루다 왔는데… 별 고통 없이 발치! 제가 너무 쫄았나 봅니다.', text: '발치 전문 치과를 가야 한대서 미루고 미루다가 큰맘 먹고 와서 가능하다길래 발치 결정!\n\n겁 잔뜩 먹고 몸에 힘 꽉 주고 긴장 수치 올려봤는데...\n마취 주사도 생각보단 별로, 따끔한 느낌도 별로...\n뿌리가 반대로 되어있고 썩어서 절반 깨져있는 상황...\n\n치아 부러지는 느낌남. 별 고통 없이 발치!\n제가 너무 쫄았나 봅니다.\n감사합니다!' },
+    { img: 'img/guest_03.jpg', tag: '두 번째 방문', title: '여기서만 두 번째', short: '진짜로 1도 안 아프고 마취할 때만 살짝! 다들 너무 친절하시구 인형도 주시구 감사했습니다.', text: '여기서만 2번째 뽑는 건데 진짜로 1도 안 아프고 마취할 때만 살짝 아파요!\n\n다들 너무 친절하시구 인형도 주시구 너무 감사했습니다! ♡' },
+    { img: 'img/guest_04.jpg', tag: '치과가 무서웠던 분', title: '눈물까지 났는데', short: '아플까봐 눈물까지 나왔지만, 눈물이 무색하게 하나도 안 아프게 잘 뽑아주셨어요!', text: '아플까봐 눈물까지 나왔지만 실제로 하니 눈물이 무색하게 하나도 안 아프게 잘 뽑아주셨어요!\n\n감사합니당.' },
+    { img: 'img/guest_05.jpg', tag: '첫 방문', title: '너무 긴장했지만', short: '주변에서 사랑니 뺄 때 너무 아프다고 해서 긴장했지만, 아픈 곳 하나 없이 정말 잘 뺐습니다.', text: '주변에서 사랑니 뺄 때 너무 아프다고 해서 너무 긴장했지만 아픈 곳 하나없이 정말 잘 뺐습니다.' },
+    { img: 'img/guest_06.jpg', tag: '마지막 사랑니', title: '"네? 벌써요?"', short: '원장쌤이 세 번? 움직이시더니 "다 됐어요~" "네? 벌써요?" 별 느낌 없이 뽑았네요.', text: '마지막 사랑니 뽑는 날.\n\n예~전 처음 사랑니를 뽑았을 때는 회사 출근도 못할만큼 넘..넘.. 아팠었어요.\n마지막 사랑니를 남겨두고 미루고 미루다... 드디어...\n\n마취를 하기는 했지만...\n원장쌤이 세번? 움직이시더니 "다 됐어요~"\n"네? 벌써요?"\n\n별 느낌없이 뽑았네요.\n잘 배우신 분께 뽑으니 이런 느낌이군요. ㅎㅎㅎㅎ\n감사합니다~' }
+  ];
+  var sc = document.getElementById('g-scroller');
+  notes.forEach(function (n, i) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'note' + (n.cover ? ' cover' : '');
+    b.innerHTML = '<img loading="lazy" alt="" src="' + n.img + '"><span class="txt"><span class="tag"></span><q></q><span class="more">' + (n.cover ? '방명록 소개 보기 →' : '손글씨 원본 보기 →') + '</span></span>';
+    b.querySelector('img').alt = n.cover ? '실물 방명록 표지' : '환자 자필 방명록 원본 ' + i;
+    b.querySelector('.tag').textContent = n.tag;
+    b.querySelector('q').textContent = n.short;
+    b.addEventListener('click', function () { openNote(i); });
+    sc.appendChild(b);
+  });
+  function step(dir) {
+    var card = sc.querySelector('.note'); if (!card) return;
+    sc.scrollBy({ left: dir * (card.getBoundingClientRect().width + 18), behavior: 'smooth' });
+  }
+  document.getElementById('g-prev').addEventListener('click', function () { step(-1); });
+  document.getElementById('g-next').addEventListener('click', function () { step(1); });
+  sc.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
+
+  var dlg = document.getElementById('viewer');
+  function openNote(i) {
+    var n = notes[i];
+    document.getElementById('v-img').src = n.img;
+    document.getElementById('v-img').alt = n.cover ? '실물 방명록 표지' : '환자 자필 방명록 원본';
+    document.getElementById('v-tag').textContent = n.tag;
+    document.getElementById('v-title').textContent = n.title;
+    document.getElementById('v-text').textContent = n.text;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  document.getElementById('v-close').addEventListener('click', function () { dlg.close ? dlg.close() : dlg.removeAttribute('open'); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+
+  /* ---------- 오시는 길 영상 ---------- */
+  var v = document.getElementById('route-video'), tg = document.getElementById('route-toggle'), bar = document.getElementById('route-bar');
+  var legBtns = Array.prototype.slice.call(document.querySelectorAll('#route-legs button'));
+  function setBtn() { var playing = !v.paused; tg.textContent = playing ? '❚❚ 일시정지' : '▶ 길 안내 재생'; tg.setAttribute('aria-pressed', playing ? 'true' : 'false'); }
+  function play() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  tg.addEventListener('click', function () { if (v.paused) play(); else v.pause(); });
+  v.addEventListener('click', function () { if (v.paused) play(); else v.pause(); });
+  v.addEventListener('play', setBtn); v.addEventListener('pause', setBtn);
+  v.addEventListener('timeupdate', function () {
+    if (v.duration) bar.style.width = (v.currentTime / v.duration * 100) + '%';
+    var cur = 0; legBtns.forEach(function (b, i) { if (v.currentTime + 0.05 >= parseFloat(b.dataset.t)) cur = i; });
+    legBtns.forEach(function (b, i) { if (i === cur) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+  });
+  legBtns.forEach(function (b) { b.addEventListener('click', function () { v.currentTime = parseFloat(b.dataset.t); play(); }); });
+  legBtns[0].setAttribute('aria-current', 'step');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && 'IntersectionObserver' in window) {
+    var started = false;
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting && !started) { started = true; play(); } else if (!e.isIntersecting && !v.paused) { v.pause(); started = false; } });
+    }, { threshold: 0.5 }).observe(v);
+  }
+
+  /* ---------- 신문기사 크게 보기 ---------- */
+  var nv = document.getElementById('news-viewer');
+  function openNews() { if (nv.showModal) nv.showModal(); else nv.setAttribute('open', ''); }
+  document.getElementById('news-open').addEventListener('click', openNews);
+  document.getElementById('news-open-2').addEventListener('click', openNews);
+  document.getElementById('news-close').addEventListener('click', function () { nv.close ? nv.close() : nv.removeAttribute('open'); });
+  nv.addEventListener('click', function (e) { if (e.target === nv) nv.close(); });
+
+  /* ---------- 비급여 진료비 및 약관 안내 팝업 ---------- */
+  var iv = document.getElementById('info-viewer');
+  var ivTitle = document.getElementById('iv-title');
+  var ivBody = document.getElementById('iv-body');
+  var infoData = {
+    nonpay: {
+      title: '비급여 진료비 안내',
+      html: '<p>고운누리치과는 보건복지부 비급여 진료비용 고지 기준에 따라 항목별 비용을 투명하게 안내합니다. (단위: 원)</p>'
+        + '<h4 class="fee-cat">임플란트 · 골이식 · 정밀 검사</h4>'
+        + '<table class="fee-table"><tbody>'
+        + '<tr><td>임플란트 (구치부 / 어금니)</td><td>1,000,000원</td></tr>'
+        + '<tr><td>임플란트 (전치부 / 앞니)</td><td>1,200,000원</td></tr>'
+        + '<tr><td>임플란트 폰틱 (인공치아 추가)</td><td>600,000원</td></tr>'
+        + '<tr><td>임플란트 지대주 (어버트먼트)</td><td>100,000원</td></tr>'
+        + '<tr><td>상악동 거상술 (개당)</td><td>500,000원</td></tr>'
+        + '<tr><td>골이식 A (뼈이식)</td><td>300,000원</td></tr>'
+        + '<tr><td>골이식 B (뼈이식)</td><td>400,000원</td></tr>'
+        + '<tr><td>3D CT 정밀 촬영</td><td>50,000원</td></tr>'
+        + '<tr><td>CA 정밀 촬영</td><td>50,000원</td></tr>'
+        + '</tbody></table>'
+        + '<h4 class="fee-cat">보철 · 크라운 · 인레이 · 코어</h4>'
+        + '<table class="fee-table"><tbody>'
+        + '<tr><td>지르코니아 크라운 (구치부)</td><td>450,000원</td></tr>'
+        + '<tr><td>지르코니아 크라운 (전치부)</td><td>550,000원</td></tr>'
+        + '<tr><td>골드 크라운 (Gold Crown)</td><td>600,000원</td></tr>'
+        + '<tr><td>PFM 크라운 (전치부)</td><td>450,000원</td></tr>'
+        + '<tr><td>서베이드 크라운 (틀니용 SV)</td><td>450,000원</td></tr>'
+        + '<tr><td>브릿지 크라운 (구치부)</td><td>450,000원</td></tr>'
+        + '<tr><td>브릿지 크라운 (전치부)</td><td>550,000원</td></tr>'
+        + '<tr><td>유치 기성금속관 (SS 크라운)</td><td>100,000원</td></tr>'
+        + '<tr><td>이맥스(e.max) · 하이브리드 인레이</td><td>280,000원</td></tr>'
+        + '<tr><td>골드 인레이 (Gold Inlay)</td><td>380,000원</td></tr>'
+        + '<tr><td>코어 (치아 보강)</td><td>50,000원</td></tr>'
+        + '<tr><td>포스트 + 코어</td><td>100,000원</td></tr>'
+        + '<tr><td>코어 단독 수복</td><td>100,000원</td></tr>'
+        + '</tbody></table>'
+        + '<h4 class="fee-cat">충치(레진) · 틀니 · 예방</h4>'
+        + '<table class="fee-table"><tbody>'
+        + '<tr><td>레진 수복 (구치부)</td><td>100,000원</td></tr>'
+        + '<tr><td>레진 수복 (소구치)</td><td>100,000원</td></tr>'
+        + '<tr><td>레진 수복 (전치부)</td><td>150,000원</td></tr>'
+        + '<tr><td>완전틀니 / 부분틀니</td><td>1,300,000원</td></tr>'
+        + '<tr><td>임시틀니 (플리퍼 · 개수 추가 시 별도)</td><td>150,000원</td></tr>'
+        + '<tr><td>비보험 스케일링</td><td>50,000원</td></tr>'
+        + '</tbody></table>'
+        + '<p class="info-note">환자분의 구강 상태 및 치료 난이도에 따라 세부 비용은 달라질 수 있으며, 치료 시작 전 원장이 직접 상세히 설명해 드립니다. (문의: 032-349-2875)</p>'
+    },
+    privacy: {
+      title: '개인정보처리방침',
+      html: '<p>고운누리치과는 환자분의 소중한 개인정보 및 진료정보를 의료법 및 개인정보 보호법에 따라 안전하게 보호·관리합니다.</p><p class="info-note">본 홈페이지는 별도의 회원가입이나 서버 개인정보 수집을 하지 않으며, 예약은 네이버 예약 공식 페이지를 통해 진행됩니다.</p>'
+    },
+    terms: {
+      title: '이용약관',
+      html: '<p>본 웹사이트에 안내된 모든 진료 정보는 환자분의 이해를 돕기 위한 일반적인 안내이며, 정확한 진단 및 치료 계획은 대표원장 진료 상담 후 결정됩니다.</p><p class="info-note">문의: 고운누리치과의원 (032-349-2875)</p>'
+    }
+  };
+  document.querySelectorAll('[data-info-modal]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var d = infoData[btn.getAttribute('data-info-modal')];
+      if (!d) return;
+      ivTitle.textContent = d.title;
+      ivBody.innerHTML = d.html;
+      if (iv.showModal) iv.showModal(); else iv.setAttribute('open', '');
+    });
+  });
+  document.getElementById('iv-close').addEventListener('click', function () { iv.close ? iv.close() : iv.removeAttribute('open'); });
+  iv.addEventListener('click', function (e) { if (e.target === iv) iv.close(); });
+
+  /* ---------- 푸터 구간 진입 시 우측 하단 플로팅 버튼 자동 숨김 ---------- */
+  var floatBar = document.querySelector('.float');
+  var footerEl = document.querySelector('footer');
+  if (floatBar && footerEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        floatBar.classList.toggle('is-hidden', entry.isIntersecting);
+      });
+    }, { threshold: 0.05 }).observe(footerEl);
+  }
+})();
+</script>
+
+</body>
+</html>
